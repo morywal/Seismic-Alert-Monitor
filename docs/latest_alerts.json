@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc" : "2026-11-29T02:55:18Z",
+  "generatedAtUtc" : "2026-11-29T11:43:36Z",
   "alerts" : [ {
     "place" : "62 km NNW of Yelizovo, Russia",
     "magnitude" : 6.7,
@@ -28,15 +28,6 @@
     "severity" : "CRITICAL",
     "reasons" : [ "Magnitude M4.5 >= M4.5", "Within 175.4 km of target (32.7157, -117.1611) <= 250 km", "Tsunami flag set by USGS" ]
   }, {
-    "place" : "10 km WSW of Point MacKenzie, Alaska",
-    "magnitude" : 4.0,
-    "latitude" : 61.333,
-    "longitude" : -150.163,
-    "depthKm" : 39.5,
-    "timestampEpochMs" : 1795846302401,
-    "severity" : "CRITICAL",
-    "reasons" : [ "Tsunami flag set by USGS" ]
-  }, {
     "place" : "7 km WSW of Manhattan Beach, CA",
     "magnitude" : 3.97,
     "latitude" : 33.85867,
@@ -45,6 +36,15 @@
     "timestampEpochMs" : 1795903691540,
     "severity" : "CRITICAL",
     "reasons" : [ "Within 176.2 km of target (32.7157, -117.1611) <= 250 km", "Tsunami flag set by USGS" ]
+  }, {
+    "place" : "5 km WSW of Hermosa Beach, CA",
+    "magnitude" : 3.95,
+    "latitude" : 33.85017,
+    "longitude" : -118.45517,
+    "depthKm" : 12.35,
+    "timestampEpochMs" : 1795925339870,
+    "severity" : "CRITICAL",
+    "reasons" : [ "Within 174.3 km of target (32.7157, -117.1611) <= 250 km", "Tsunami flag set by USGS" ]
   }, {
     "place" : "189 km N of Hicks Bay, New Zealand",
     "magnitude" : 5.5,
@@ -64,6 +64,15 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.4 >= M4.5" ]
   }, {
+    "place" : "central Mid-Atlantic Ridge",
+    "magnitude" : 5.3,
+    "latitude" : 8.2395,
+    "longitude" : -39.5199,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1795937699746,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.3 >= M4.5" ]
+  }, {
     "place" : "171 km NW of Tobelo, Indonesia",
     "magnitude" : 5.2,
     "latitude" : 2.8645,
@@ -81,6 +90,15 @@
     "timestampEpochMs" : 1795887494430,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.2 >= M4.5" ]
+  }, {
+    "place" : "78 km SSW of Lakatoro, Vanuatu",
+    "magnitude" : 5.1,
+    "latitude" : -16.7684,
+    "longitude" : 167.1811,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1795925650013,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.1 >= M4.5" ]
   }, {
     "place" : "182 km N of Hicks Bay, New Zealand",
     "magnitude" : 5.1,
@@ -109,6 +127,15 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.1 >= M4.5" ]
   }, {
+    "place" : "36 km WNW of Naha, Japan",
+    "magnitude" : 5.0,
+    "latitude" : 26.3381,
+    "longitude" : 127.3433,
+    "depthKm" : 38.294,
+    "timestampEpochMs" : 1795925831625,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.0 >= M4.5" ]
+  }, {
     "place" : "174 km NW of Tobelo, Indonesia",
     "magnitude" : 5.0,
     "latitude" : 2.8818,
@@ -117,6 +144,15 @@
     "timestampEpochMs" : 1795900366768,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.0 >= M4.5" ]
+  }, {
+    "place" : "182 km NW of Tobelo, Indonesia",
+    "magnitude" : 4.9,
+    "latitude" : 2.8131,
+    "longitude" : 126.7744,
+    "depthKm" : 35.0,
+    "timestampEpochMs" : 1795928064382,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
     "place" : "204 km E of Sola, Vanuatu",
     "magnitude" : 4.8,
@@ -127,30 +163,12 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
-    "place" : "46 km S of Tobelo, Indonesia",
-    "magnitude" : 4.7,
-    "latitude" : 1.3146,
-    "longitude" : 127.9534,
-    "depthKm" : 161.068,
-    "timestampEpochMs" : 1795864041794,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
-  }, {
-    "place" : "132 km E of Neiafu, Tonga",
+    "place" : "59 km NE of Lae, Papua New Guinea",
     "magnitude" : 4.6,
-    "latitude" : -18.5231,
-    "longitude" : -172.7339,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1795857400051,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.6 >= M4.5" ]
-  }, {
-    "place" : "26 km NNW of Cuya, Chile",
-    "magnitude" : 4.6,
-    "latitude" : -18.945,
-    "longitude" : -70.2869,
-    "depthKm" : 78.805,
-    "timestampEpochMs" : 1795834535595,
+    "latitude" : -6.3175,
+    "longitude" : 147.3531,
+    "depthKm" : 74.947,
+    "timestampEpochMs" : 1795941497301,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.6 >= M4.5" ]
   }, {
@@ -178,15 +196,6 @@
     "longitude" : 143.6868,
     "depthKm" : 10.0,
     "timestampEpochMs" : 1795893935317,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.5 >= M4.5" ]
-  }, {
-    "place" : "154 km WSW of Banda Aceh, Indonesia",
-    "magnitude" : 4.5,
-    "latitude" : 4.7979,
-    "longitude" : 94.1555,
-    "depthKm" : 33.891,
-    "timestampEpochMs" : 1795854638530,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
@@ -243,6 +252,24 @@
     "timestampEpochMs" : 1795894984750,
     "severity" : "LOW",
     "reasons" : [ "Within 176.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km WSW of Hermosa Beach, CA",
+    "magnitude" : 3.33,
+    "latitude" : 33.85183,
+    "longitude" : -118.45934,
+    "depthKm" : 12.5,
+    "timestampEpochMs" : 1795928840790,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "5 km SW of Manhattan Beach, CA",
+    "magnitude" : 2.99,
+    "latitude" : 33.85833,
+    "longitude" : -118.45483,
+    "depthKm" : 12.49,
+    "timestampEpochMs" : 1795941759450,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "8 km WSW of Hermosa Beach, CA",
     "magnitude" : 2.97,
@@ -334,6 +361,24 @@
     "severity" : "LOW",
     "reasons" : [ "Within 174.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "7 km WSW of Hermosa Beach, CA",
+    "magnitude" : 2.49,
+    "latitude" : 33.846,
+    "longitude" : -118.471,
+    "depthKm" : 13.48,
+    "timestampEpochMs" : 1795926166470,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km WSW of Manhattan Beach, CA",
+    "magnitude" : 2.45,
+    "latitude" : 33.85367,
+    "longitude" : -118.46867,
+    "depthKm" : 12.39,
+    "timestampEpochMs" : 1795946036640,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.5 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "7 km WSW of Manhattan Beach, CA",
     "magnitude" : 2.42,
     "latitude" : 33.85917,
@@ -415,6 +460,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 176.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "6 km SW of Manhattan Beach, CA",
+    "magnitude" : 2.25,
+    "latitude" : 33.85483,
+    "longitude" : -118.46417,
+    "depthKm" : 10.84,
+    "timestampEpochMs" : 1795951110180,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "9 km WSW of Hermosa Beach, CA",
     "magnitude" : 2.22,
     "latitude" : 33.83833,
@@ -423,6 +477,24 @@
     "timestampEpochMs" : 1795887225670,
     "severity" : "LOW",
     "reasons" : [ "Within 176.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km W of Hermosa Beach, CA",
+    "magnitude" : 2.19,
+    "latitude" : 33.8515,
+    "longitude" : -118.46633,
+    "depthKm" : 12.47,
+    "timestampEpochMs" : 1795936867380,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "9 km WSW of Manhattan Beach, CA",
+    "magnitude" : 2.19,
+    "latitude" : 33.85883,
+    "longitude" : -118.50533,
+    "depthKm" : 10.88,
+    "timestampEpochMs" : 1795931630000,
+    "severity" : "LOW",
+    "reasons" : [ "Within 178.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "8 km WSW of Manhattan Beach, CA",
     "magnitude" : 2.18,
@@ -478,6 +550,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 175.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "8 km WSW of Hermosa Beach, CA",
+    "magnitude" : 2.11,
+    "latitude" : 33.839,
+    "longitude" : -118.48183,
+    "depthKm" : 13.19,
+    "timestampEpochMs" : 1795926447860,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "8 km WSW of Manhattan Beach, CA",
     "magnitude" : 2.11,
     "latitude" : 33.8575,
@@ -496,6 +577,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 174.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "6 km WSW of Hermosa Beach, CA",
+    "magnitude" : 2.09,
+    "latitude" : 33.84567,
+    "longitude" : -118.46617,
+    "depthKm" : 11.42,
+    "timestampEpochMs" : 1795926144470,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "10 km WSW of Manhattan Beach, CA",
     "magnitude" : 2.09,
     "latitude" : 33.843,
@@ -504,6 +594,15 @@
     "timestampEpochMs" : 1795887287700,
     "severity" : "LOW",
     "reasons" : [ "Within 176.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "5 km W of Hermosa Beach, CA",
+    "magnitude" : 2.07,
+    "latitude" : 33.855,
+    "longitude" : -118.45083,
+    "depthKm" : 12.76,
+    "timestampEpochMs" : 1795936616450,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "7 km WSW of Hermosa Beach, CA",
     "magnitude" : 2.04,
@@ -559,6 +658,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 177.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "3 km SW of Anaheim, CA",
+    "magnitude" : 1.98,
+    "latitude" : 33.816,
+    "longitude" : -117.91667,
+    "depthKm" : 0.33,
+    "timestampEpochMs" : 1795936610400,
+    "severity" : "LOW",
+    "reasons" : [ "Within 141.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "7 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.98,
     "latitude" : 33.85767,
@@ -567,6 +675,15 @@
     "timestampEpochMs" : 1795888543860,
     "severity" : "LOW",
     "reasons" : [ "Within 176.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km W of Hermosa Beach, CA",
+    "magnitude" : 1.96,
+    "latitude" : 33.85117,
+    "longitude" : -118.46733,
+    "depthKm" : 12.89,
+    "timestampEpochMs" : 1795930369920,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.95,
@@ -579,12 +696,39 @@
   }, {
     "place" : "9 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.94,
+    "latitude" : 33.85633,
+    "longitude" : -118.5005,
+    "depthKm" : 12.27,
+    "timestampEpochMs" : 1795938655540,
+    "severity" : "LOW",
+    "reasons" : [ "Within 177.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "9 km WSW of Manhattan Beach, CA",
+    "magnitude" : 1.94,
     "latitude" : 33.85033,
     "longitude" : -118.495,
     "depthKm" : 12.53,
     "timestampEpochMs" : 1795897099650,
     "severity" : "LOW",
     "reasons" : [ "Within 176.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "44 km NNE of Yuma, AZ",
+    "magnitude" : 1.93,
+    "latitude" : 33.114,
+    "longitude" : -114.5265,
+    "depthKm" : 8.49,
+    "timestampEpochMs" : 1795938089780,
+    "severity" : "LOW",
+    "reasons" : [ "Within 249.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.92,
+    "latitude" : 33.84833,
+    "longitude" : -118.46567,
+    "depthKm" : 12.78,
+    "timestampEpochMs" : 1795950821590,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "9 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.92,
@@ -613,15 +757,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 176.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "0 km WNW of Pacoima, CA",
-    "magnitude" : 1.92,
-    "latitude" : 34.26633,
-    "longitude" : -118.42333,
-    "depthKm" : 10.76,
-    "timestampEpochMs" : 1795855097090,
-    "severity" : "LOW",
-    "reasons" : [ "Within 208.4 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "17 km WNW of Progreso, B.C., MX",
     "magnitude" : 1.91,
     "latitude" : 32.63017,
@@ -649,6 +784,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 175.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "3 km ESE of La Habra Heights, CA",
+    "magnitude" : 1.87,
+    "latitude" : 33.95533,
+    "longitude" : -117.92367,
+    "depthKm" : 29.76,
+    "timestampEpochMs" : 1795926443470,
+    "severity" : "LOW",
+    "reasons" : [ "Within 155.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "8 km WSW of Hermosa Beach, CA",
     "magnitude" : 1.84,
     "latitude" : 33.84533,
@@ -666,6 +810,15 @@
     "timestampEpochMs" : 1795893343350,
     "severity" : "LOW",
     "reasons" : [ "Within 175.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.81,
+    "latitude" : 33.84967,
+    "longitude" : -118.461,
+    "depthKm" : 11.22,
+    "timestampEpochMs" : 1795928398540,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "9 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.81,
@@ -730,6 +883,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 173.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "6 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.78,
+    "latitude" : 33.85083,
+    "longitude" : -118.4625,
+    "depthKm" : 11.12,
+    "timestampEpochMs" : 1795950904740,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "7 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.77,
     "latitude" : 33.85533,
@@ -756,6 +918,15 @@
     "timestampEpochMs" : 1795888880860,
     "severity" : "LOW",
     "reasons" : [ "Within 176.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "9 km WSW of Manhattan Beach, CA",
+    "magnitude" : 1.76,
+    "latitude" : 33.84583,
+    "longitude" : -118.49317,
+    "depthKm" : 14.27,
+    "timestampEpochMs" : 1795945202900,
+    "severity" : "LOW",
+    "reasons" : [ "Within 176.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "8 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.76,
@@ -829,6 +1000,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 175.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "8 km WSW of Manhattan Beach, CA",
+    "magnitude" : 1.71,
+    "latitude" : 33.8545,
+    "longitude" : -118.4905,
+    "depthKm" : 12.48,
+    "timestampEpochMs" : 1795932855550,
+    "severity" : "LOW",
+    "reasons" : [ "Within 176.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "8 km WSW of Hermosa Beach, CA",
     "magnitude" : 1.7,
     "latitude" : 33.84083,
@@ -892,6 +1072,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 174.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "6 km WSW of El Segundo, CA",
+    "magnitude" : 1.65,
+    "latitude" : 33.906,
+    "longitude" : -118.47867,
+    "depthKm" : 13.59,
+    "timestampEpochMs" : 1795936853370,
+    "severity" : "LOW",
+    "reasons" : [ "Within 180.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "7 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.64,
     "latitude" : 33.8525,
@@ -909,6 +1098,33 @@
     "timestampEpochMs" : 1795892437510,
     "severity" : "LOW",
     "reasons" : [ "Within 175.2 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.63,
+    "latitude" : 33.85117,
+    "longitude" : -118.464,
+    "depthKm" : 13.24,
+    "timestampEpochMs" : 1795933008860,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "7 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.63,
+    "latitude" : 33.84083,
+    "longitude" : -118.46567,
+    "depthKm" : 13.54,
+    "timestampEpochMs" : 1795925253590,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.2 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "7 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.62,
+    "latitude" : 33.85033,
+    "longitude" : -118.47033,
+    "depthKm" : 12.08,
+    "timestampEpochMs" : 1795930696380,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "8 km WSW of Hermosa Beach, CA",
     "magnitude" : 1.62,
@@ -982,6 +1198,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 177.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "5 km WSW of Manhattan Beach, CA",
+    "magnitude" : 1.57,
+    "latitude" : 33.8615,
+    "longitude" : -118.45983,
+    "depthKm" : 12.52,
+    "timestampEpochMs" : 1795930932880,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.5 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "6 km W of Hermosa Beach, CA",
     "magnitude" : 1.54,
     "latitude" : 33.85233,
@@ -999,6 +1224,24 @@
     "timestampEpochMs" : 1795914640590,
     "severity" : "LOW",
     "reasons" : [ "Within 175.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.49,
+    "latitude" : 33.84433,
+    "longitude" : -118.457,
+    "depthKm" : 14.39,
+    "timestampEpochMs" : 1795945190560,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "17 km WNW of Progreso, B.C., MX",
+    "magnitude" : 1.48,
+    "latitude" : 32.631,
+    "longitude" : -115.75633,
+    "depthKm" : 3.16,
+    "timestampEpochMs" : 1795941117640,
+    "severity" : "LOW",
+    "reasons" : [ "Within 131.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km N of Lake Henshaw, CA",
     "magnitude" : 1.48,
@@ -1027,6 +1270,33 @@
     "severity" : "LOW",
     "reasons" : [ "Within 173.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "6 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.43,
+    "latitude" : 33.84367,
+    "longitude" : -118.4565,
+    "depthKm" : 13.92,
+    "timestampEpochMs" : 1795928186190,
+    "severity" : "LOW",
+    "reasons" : [ "Within 173.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.38,
+    "latitude" : 33.8495,
+    "longitude" : -118.46417,
+    "depthKm" : 11.94,
+    "timestampEpochMs" : 1795951980330,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km N of Lake Henshaw, CA",
+    "magnitude" : 1.34,
+    "latitude" : 33.29567,
+    "longitude" : -116.77467,
+    "depthKm" : 9.16,
+    "timestampEpochMs" : 1795949591850,
+    "severity" : "LOW",
+    "reasons" : [ "Within 73.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "5 km S of Castaic, CA",
     "magnitude" : 1.31,
     "latitude" : 34.4425,
@@ -1036,14 +1306,41 @@
     "severity" : "LOW",
     "reasons" : [ "Within 235.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "11 km SSW of Idyllwild, CA",
-    "magnitude" : 1.22,
-    "latitude" : 33.64967,
-    "longitude" : -116.75767,
-    "depthKm" : 13.85,
-    "timestampEpochMs" : 1795844612140,
+    "place" : "5 km W of Hermosa Beach, CA",
+    "magnitude" : 1.27,
+    "latitude" : 33.85483,
+    "longitude" : -118.456,
+    "depthKm" : 13.04,
+    "timestampEpochMs" : 1795947159330,
     "severity" : "LOW",
-    "reasons" : [ "Within 110.4 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 174.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "14 km N of Borrego Springs, CA",
+    "magnitude" : 1.25,
+    "latitude" : 33.37783,
+    "longitude" : -116.395,
+    "depthKm" : 13.13,
+    "timestampEpochMs" : 1795945045310,
+    "severity" : "LOW",
+    "reasons" : [ "Within 102.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "7 km NW of Lake Elsinore, CA",
+    "magnitude" : 1.19,
+    "latitude" : 33.70717,
+    "longitude" : -117.3875,
+    "depthKm" : 28.92,
+    "timestampEpochMs" : 1795930457450,
+    "severity" : "LOW",
+    "reasons" : [ "Within 112.2 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "8 km E of San Diego Country Estates, CA",
+    "magnitude" : 1.16,
+    "latitude" : 33.01433,
+    "longitude" : -116.6935,
+    "depthKm" : 27.37,
+    "timestampEpochMs" : 1795930461000,
+    "severity" : "LOW",
+    "reasons" : [ "Within 54.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "2 km SSE of Universal City, CA",
     "magnitude" : 1.13,
@@ -1053,6 +1350,15 @@
     "timestampEpochMs" : 1795878530930,
     "severity" : "LOW",
     "reasons" : [ "Within 190.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km N of Lake Henshaw, CA",
+    "magnitude" : 1.08,
+    "latitude" : 33.29783,
+    "longitude" : -116.77467,
+    "depthKm" : 8.29,
+    "timestampEpochMs" : 1795943096810,
+    "severity" : "LOW",
+    "reasons" : [ "Within 74.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "5 km SW of Anza, CA",
     "magnitude" : 1.08,
@@ -1081,14 +1387,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 169.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "15 km E of Ocotillo, CA",
-    "magnitude" : 1.0,
-    "latitude" : 32.75183,
-    "longitude" : -115.833,
-    "depthKm" : 7.54,
-    "timestampEpochMs" : 1795853606800,
+    "place" : "12 km NE of Coachella, CA",
+    "magnitude" : 0.98,
+    "latitude" : 33.76317,
+    "longitude" : -116.09167,
+    "depthKm" : 1.11,
+    "timestampEpochMs" : 1795922666720,
     "severity" : "LOW",
-    "reasons" : [ "Within 124.3 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 153.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "5 km SW of Anza, CA",
     "magnitude" : 0.94,
@@ -1099,6 +1405,33 @@
     "severity" : "LOW",
     "reasons" : [ "Within 99.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "19 km ESE of Anza, CA",
+    "magnitude" : 0.91,
+    "latitude" : 33.48,
+    "longitude" : -116.487,
+    "depthKm" : 7.32,
+    "timestampEpochMs" : 1795928950530,
+    "severity" : "LOW",
+    "reasons" : [ "Within 105.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km ESE of Wrightwood, CA",
+    "magnitude" : 0.84,
+    "latitude" : 34.34033,
+    "longitude" : -117.594,
+    "depthKm" : 9.76,
+    "timestampEpochMs" : 1795943209180,
+    "severity" : "LOW",
+    "reasons" : [ "Within 185.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km N of Lake Henshaw, CA",
+    "magnitude" : 0.84,
+    "latitude" : 33.299,
+    "longitude" : -116.77217,
+    "depthKm" : 9.06,
+    "timestampEpochMs" : 1795942702880,
+    "severity" : "LOW",
+    "reasons" : [ "Within 74.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "4 km SW of Anza, CA",
     "magnitude" : 0.84,
     "latitude" : 33.53417,
@@ -1107,6 +1440,24 @@
     "timestampEpochMs" : 1795910351430,
     "severity" : "LOW",
     "reasons" : [ "Within 100.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km SW of Anza, CA",
+    "magnitude" : 0.82,
+    "latitude" : 33.53233,
+    "longitude" : -116.712,
+    "depthKm" : 5.87,
+    "timestampEpochMs" : 1795928369380,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "17 km N of Borrego Springs, CA",
+    "magnitude" : 0.8,
+    "latitude" : 33.411,
+    "longitude" : -116.353,
+    "depthKm" : 12.64,
+    "timestampEpochMs" : 1795937203120,
+    "severity" : "LOW",
+    "reasons" : [ "Within 107.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "5 km E of Aguanga, CA",
     "magnitude" : 0.7,
@@ -1117,6 +1468,33 @@
     "severity" : "LOW",
     "reasons" : [ "Within 87.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "10 km SE of Winchester, CA",
+    "magnitude" : 0.67,
+    "latitude" : 33.6425,
+    "longitude" : -117.01,
+    "depthKm" : 13.1,
+    "timestampEpochMs" : 1795931175460,
+    "severity" : "LOW",
+    "reasons" : [ "Within 104.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km SW of Anza, CA",
+    "magnitude" : 0.65,
+    "latitude" : 33.5355,
+    "longitude" : -116.70767,
+    "depthKm" : 6.33,
+    "timestampEpochMs" : 1795931336990,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.5 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "9 km NNW of Anza, CA",
+    "magnitude" : 0.64,
+    "latitude" : 33.6325,
+    "longitude" : -116.70083,
+    "depthKm" : 12.76,
+    "timestampEpochMs" : 1795950550280,
+    "severity" : "LOW",
+    "reasons" : [ "Within 110.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "23 km ESE of Anza, CA",
     "magnitude" : 0.61,
     "latitude" : 33.4645,
@@ -1126,14 +1504,23 @@
     "severity" : "LOW",
     "reasons" : [ "Within 106.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "12 km NE of Julian, CA",
-    "magnitude" : 0.55,
-    "latitude" : 33.1545,
-    "longitude" : -116.51167,
-    "depthKm" : 6.1,
-    "timestampEpochMs" : 1795844905590,
+    "place" : "6 km N of Lake Henshaw, CA",
+    "magnitude" : 0.53,
+    "latitude" : 33.2985,
+    "longitude" : -116.7715,
+    "depthKm" : 9.6,
+    "timestampEpochMs" : 1795950461140,
     "severity" : "LOW",
-    "reasons" : [ "Within 77.8 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 74.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "20 km E of Julian, CA",
+    "magnitude" : 0.53,
+    "latitude" : 33.06233,
+    "longitude" : -116.39,
+    "depthKm" : 14.01,
+    "timestampEpochMs" : 1795943821050,
+    "severity" : "LOW",
+    "reasons" : [ "Within 81.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "7 km SSW of Anza, CA",
     "magnitude" : 0.5,
@@ -1144,14 +1531,23 @@
     "severity" : "LOW",
     "reasons" : [ "Within 96.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "3 km SW of Anza, CA",
+    "place" : "4 km WSW of Anza, CA",
     "magnitude" : 0.49,
-    "latitude" : 33.53817,
-    "longitude" : -116.7035,
-    "depthKm" : 5.81,
-    "timestampEpochMs" : 1795837848800,
+    "latitude" : 33.53783,
+    "longitude" : -116.70817,
+    "depthKm" : 6.08,
+    "timestampEpochMs" : 1795949520900,
     "severity" : "LOW",
-    "reasons" : [ "Within 100.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 100.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km SW of Anza, CA",
+    "magnitude" : 0.44,
+    "latitude" : 33.53317,
+    "longitude" : -116.7095,
+    "depthKm" : 5.88,
+    "timestampEpochMs" : 1795922003040,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km SSW of Idyllwild, CA",
     "magnitude" : 0.44,
@@ -1170,5 +1566,41 @@
     "timestampEpochMs" : 1795899384670,
     "severity" : "LOW",
     "reasons" : [ "Within 100.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km N of Lake Henshaw, CA",
+    "magnitude" : 0.33,
+    "latitude" : 33.299,
+    "longitude" : -116.77133,
+    "depthKm" : 10.73,
+    "timestampEpochMs" : 1795939029480,
+    "severity" : "LOW",
+    "reasons" : [ "Within 74.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "3 km WSW of Anza, CA",
+    "magnitude" : 0.18,
+    "latitude" : 33.54617,
+    "longitude" : -116.70883,
+    "depthKm" : 7.39,
+    "timestampEpochMs" : 1795922401650,
+    "severity" : "LOW",
+    "reasons" : [ "Within 101.5 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km WSW of Anza, CA",
+    "magnitude" : 0.15,
+    "latitude" : 33.5365,
+    "longitude" : -116.7105,
+    "depthKm" : 5.96,
+    "timestampEpochMs" : 1795934279620,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.5 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km N of Lake Henshaw, CA",
+    "magnitude" : 0.06,
+    "latitude" : 33.29933,
+    "longitude" : -116.766,
+    "depthKm" : 10.23,
+    "timestampEpochMs" : 1795951656790,
+    "severity" : "LOW",
+    "reasons" : [ "Within 74.6 km of target (32.7157, -117.1611) <= 250 km" ]
   } ]
 }
