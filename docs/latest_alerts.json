@@ -1,15 +1,6 @@
 {
-  "generatedAtUtc" : "2026-12-05T18:54:09Z",
+  "generatedAtUtc" : "2026-12-06T00:50:40Z",
   "alerts" : [ {
-    "place" : "Fiji region",
-    "magnitude" : 6.4,
-    "latitude" : -21.8333,
-    "longitude" : -179.6413,
-    "depthKm" : 571.0,
-    "timestampEpochMs" : 1796422557515,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M6.4 >= M4.5" ]
-  }, {
     "place" : "southern East Pacific Rise",
     "magnitude" : 6.1,
     "latitude" : -56.0877,
@@ -37,6 +28,15 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
+    "place" : "south of the Kermadec Islands",
+    "magnitude" : 4.8,
+    "latitude" : -32.3153,
+    "longitude" : -178.2411,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1796498557150,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.8 >= M4.5" ]
+  }, {
     "place" : "237 km SSE of Sarangani, Philippines",
     "magnitude" : 4.8,
     "latitude" : 3.4155,
@@ -45,6 +45,15 @@
     "timestampEpochMs" : 1796475982298,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.8 >= M4.5" ]
+  }, {
+    "place" : "88 km NW of Campo Verde, Peru",
+    "magnitude" : 4.7,
+    "latitude" : -8.0127,
+    "longitude" : -75.459,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1796507739475,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
   }, {
     "place" : "40 km SSE of San Mateo del Mar, Mexico",
     "magnitude" : 4.7,
@@ -72,6 +81,15 @@
     "timestampEpochMs" : 1796441798309,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.7 >= M4.5" ]
+  }, {
+    "place" : "103 km NNE of Tatsugō, Japan",
+    "magnitude" : 4.6,
+    "latitude" : 29.3134,
+    "longitude" : 129.9919,
+    "depthKm" : 74.381,
+    "timestampEpochMs" : 1796502518763,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.6 >= M4.5" ]
   }, {
     "place" : "55 km NNE of Tocopilla, Chile",
     "magnitude" : 4.6,
@@ -145,15 +163,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 176.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "6 km N of Lake Henshaw, CA",
-    "magnitude" : 2.8,
-    "latitude" : 33.29317,
-    "longitude" : -116.76334,
-    "depthKm" : 12.05,
-    "timestampEpochMs" : 1796430092230,
-    "severity" : "LOW",
-    "reasons" : [ "Within 74.2 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "5 km SW of Anza, CA",
     "magnitude" : 1.98,
     "latitude" : 33.531,
@@ -208,23 +217,23 @@
     "severity" : "LOW",
     "reasons" : [ "Within 176.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "3 km SSW of Palomar Observatory, CA",
-    "magnitude" : 1.58,
-    "latitude" : 33.33567,
-    "longitude" : -116.87967,
-    "depthKm" : 24.38,
-    "timestampEpochMs" : 1796432629920,
+    "place" : "2 km SSE of El Monte, CA",
+    "magnitude" : 1.68,
+    "latitude" : 34.05583,
+    "longitude" : -118.01633,
+    "depthKm" : 12.36,
+    "timestampEpochMs" : 1796514785160,
     "severity" : "LOW",
-    "reasons" : [ "Within 73.8 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 168.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "12 km SE of Anza, CA",
     "magnitude" : 1.52,
-    "latitude" : 33.47333,
-    "longitude" : -116.58933,
-    "depthKm" : 8.97,
-    "timestampEpochMs" : 1796432634830,
+    "latitude" : 33.47533,
+    "longitude" : -116.58467,
+    "depthKm" : 8.88,
+    "timestampEpochMs" : 1796432634820,
     "severity" : "LOW",
-    "reasons" : [ "Within 99.7 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 100.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "3 km WNW of Muscoy, CA",
     "magnitude" : 1.36,
@@ -235,77 +244,23 @@
     "severity" : "LOW",
     "reasons" : [ "Within 162.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "8 km NE of Encinitas, CA",
-    "magnitude" : 1.33,
-    "latitude" : 33.0925,
-    "longitude" : -117.23883,
-    "depthKm" : 2.58,
-    "timestampEpochMs" : 1796467490630,
-    "severity" : "LOW",
-    "reasons" : [ "Within 42.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "5 km SE of Loma Linda, CA",
-    "magnitude" : 1.29,
-    "latitude" : 34.01333,
-    "longitude" : -117.22483,
-    "depthKm" : 15.99,
-    "timestampEpochMs" : 1796428711190,
-    "severity" : "LOW",
-    "reasons" : [ "Within 144.4 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "12 km S of Salton City, CA",
     "magnitude" : 1.28,
-    "latitude" : 33.18683,
-    "longitude" : -115.944,
-    "depthKm" : 6.86,
-    "timestampEpochMs" : 1796472130150,
+    "latitude" : 33.18917,
+    "longitude" : -115.9445,
+    "depthKm" : 6.94,
+    "timestampEpochMs" : 1796472130120,
     "severity" : "LOW",
     "reasons" : [ "Within 125.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "26 km NW of Ocotillo, CA",
-    "magnitude" : 1.28,
-    "latitude" : 32.87383,
-    "longitude" : -116.22033,
-    "depthKm" : 11.52,
-    "timestampEpochMs" : 1796431458880,
+    "place" : "12 km S of Hemet, CA",
+    "magnitude" : 1.26,
+    "latitude" : 33.64367,
+    "longitude" : -116.95233,
+    "depthKm" : 25.52,
+    "timestampEpochMs" : 1796502989510,
     "severity" : "LOW",
-    "reasons" : [ "Within 89.7 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "6 km N of Lake Henshaw, CA",
-    "magnitude" : 1.27,
-    "latitude" : 33.2975,
-    "longitude" : -116.7725,
-    "depthKm" : 9.73,
-    "timestampEpochMs" : 1796430092390,
-    "severity" : "LOW",
-    "reasons" : [ "Within 74.2 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "9 km WNW of Anza, CA",
-    "magnitude" : 1.25,
-    "latitude" : 33.57633,
-    "longitude" : -116.76567,
-    "depthKm" : 12.35,
-    "timestampEpochMs" : 1796428812050,
-    "severity" : "LOW",
-    "reasons" : [ "Within 102.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "5 km NNW of Lake Elsinore, CA",
-    "magnitude" : 1.24,
-    "latitude" : 33.71483,
-    "longitude" : -117.34183,
-    "depthKm" : 1.65,
-    "timestampEpochMs" : 1796421821470,
-    "severity" : "LOW",
-    "reasons" : [ "Within 112.4 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "4 km E of Running Springs, CA",
-    "magnitude" : 1.21,
-    "latitude" : 34.21033,
-    "longitude" : -117.06117,
-    "depthKm" : 8.15,
-    "timestampEpochMs" : 1796426897720,
-    "severity" : "LOW",
-    "reasons" : [ "Within 166.5 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 105.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km N of Lake Henshaw, CA",
     "magnitude" : 1.14,
@@ -316,12 +271,21 @@
     "severity" : "LOW",
     "reasons" : [ "Within 74.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "10 km SE of Winchester, CA",
+    "magnitude" : 1.13,
+    "latitude" : 33.63883,
+    "longitude" : -117.01417,
+    "depthKm" : 13.0,
+    "timestampEpochMs" : 1796511228670,
+    "severity" : "LOW",
+    "reasons" : [ "Within 103.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "6 km N of Lake Henshaw, CA",
     "magnitude" : 1.05,
-    "latitude" : 33.29917,
-    "longitude" : -116.77117,
-    "depthKm" : 9.67,
-    "timestampEpochMs" : 1796436921030,
+    "latitude" : 33.29867,
+    "longitude" : -116.77033,
+    "depthKm" : 10.66,
+    "timestampEpochMs" : 1796436920980,
     "severity" : "LOW",
     "reasons" : [ "Within 74.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
@@ -336,21 +300,21 @@
   }, {
     "place" : "4 km WSW of Aguanga, CA",
     "magnitude" : 1.0,
-    "latitude" : 33.42817,
-    "longitude" : -116.90433,
-    "depthKm" : 5.92,
-    "timestampEpochMs" : 1796444320980,
+    "latitude" : 33.43033,
+    "longitude" : -116.903,
+    "depthKm" : 5.78,
+    "timestampEpochMs" : 1796444321000,
     "severity" : "LOW",
-    "reasons" : [ "Within 82.8 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 83.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km N of Lake Henshaw, CA",
     "magnitude" : 0.98,
-    "latitude" : 33.29767,
-    "longitude" : -116.77,
-    "depthKm" : 9.54,
-    "timestampEpochMs" : 1796444856420,
+    "latitude" : 33.299,
+    "longitude" : -116.7695,
+    "depthKm" : 10.25,
+    "timestampEpochMs" : 1796444856370,
     "severity" : "LOW",
-    "reasons" : [ "Within 74.3 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 74.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "24 km NNW of Borrego Springs, CA",
     "magnitude" : 0.95,
@@ -361,103 +325,103 @@
     "severity" : "LOW",
     "reasons" : [ "Within 107.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "2 km NNW of Glen Avon, CA",
+    "place" : "2 km N of Glen Avon, CA",
     "magnitude" : 0.94,
-    "latitude" : 34.03017,
-    "longitude" : -117.4945,
-    "depthKm" : 17.66,
-    "timestampEpochMs" : 1796469962470,
+    "latitude" : 34.03367,
+    "longitude" : -117.48767,
+    "depthKm" : 17.36,
+    "timestampEpochMs" : 1796469962460,
     "severity" : "LOW",
-    "reasons" : [ "Within 149.4 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 149.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "7 km ENE of Cabazon, CA",
     "magnitude" : 0.88,
-    "latitude" : 33.93933,
-    "longitude" : -116.7165,
-    "depthKm" : 9.42,
-    "timestampEpochMs" : 1796464791150,
+    "latitude" : 33.93717,
+    "longitude" : -116.714,
+    "depthKm" : 8.63,
+    "timestampEpochMs" : 1796464791180,
     "severity" : "LOW",
-    "reasons" : [ "Within 142.2 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 142.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km N of Lake Henshaw, CA",
     "magnitude" : 0.79,
-    "latitude" : 33.29767,
-    "longitude" : -116.7715,
-    "depthKm" : 9.5,
-    "timestampEpochMs" : 1796474756390,
+    "latitude" : 33.29733,
+    "longitude" : -116.77483,
+    "depthKm" : 10.08,
+    "timestampEpochMs" : 1796474756350,
     "severity" : "LOW",
-    "reasons" : [ "Within 74.2 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 74.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km N of Lake Henshaw, CA",
     "magnitude" : 0.78,
-    "latitude" : 33.29783,
-    "longitude" : -116.768,
-    "depthKm" : 10.1,
-    "timestampEpochMs" : 1796444601080,
+    "latitude" : 33.29833,
+    "longitude" : -116.76967,
+    "depthKm" : 11.11,
+    "timestampEpochMs" : 1796444601020,
     "severity" : "LOW",
     "reasons" : [ "Within 74.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km N of Lake Henshaw, CA",
     "magnitude" : 0.75,
-    "latitude" : 33.29733,
-    "longitude" : -116.7705,
-    "depthKm" : 10.18,
-    "timestampEpochMs" : 1796453266810,
+    "latitude" : 33.29633,
+    "longitude" : -116.77167,
+    "depthKm" : 10.93,
+    "timestampEpochMs" : 1796453266760,
     "severity" : "LOW",
-    "reasons" : [ "Within 74.2 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 74.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "4 km WSW of Anza, CA",
     "magnitude" : 0.71,
-    "latitude" : 33.53933,
+    "latitude" : 33.53817,
     "longitude" : -116.7065,
-    "depthKm" : 6.15,
-    "timestampEpochMs" : 1796444836890,
+    "depthKm" : 6.09,
+    "timestampEpochMs" : 1796444836880,
     "severity" : "LOW",
-    "reasons" : [ "Within 100.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 100.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "4 km NNW of Valle Vista, CA",
-    "magnitude" : 0.66,
-    "latitude" : 33.78183,
-    "longitude" : -116.9115,
-    "depthKm" : 10.91,
-    "timestampEpochMs" : 1796419122390,
+    "place" : "9 km WNW of Anza, CA",
+    "magnitude" : 0.69,
+    "latitude" : 33.5835,
+    "longitude" : -116.76033,
+    "depthKm" : 11.78,
+    "timestampEpochMs" : 1796497490800,
     "severity" : "LOW",
-    "reasons" : [ "Within 120.8 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 103.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "10 km NNW of Anza, CA",
+    "place" : "11 km NNW of Anza, CA",
     "magnitude" : 0.56,
-    "latitude" : 33.64317,
-    "longitude" : -116.7105,
-    "depthKm" : 13.86,
-    "timestampEpochMs" : 1796465228420,
+    "latitude" : 33.64533,
+    "longitude" : -116.70767,
+    "depthKm" : 13.82,
+    "timestampEpochMs" : 1796465228410,
     "severity" : "LOW",
-    "reasons" : [ "Within 111.3 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 111.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "11 km NE of Aguanga, CA",
+    "place" : "11 km WSW of Anza, CA",
     "magnitude" : 0.54,
-    "latitude" : 33.50533,
-    "longitude" : -116.776,
-    "depthKm" : 7.41,
-    "timestampEpochMs" : 1796459899360,
+    "latitude" : 33.5055,
+    "longitude" : -116.7725,
+    "depthKm" : 7.26,
+    "timestampEpochMs" : 1796459899370,
     "severity" : "LOW",
-    "reasons" : [ "Within 94.8 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 95.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km N of Lake Henshaw, CA",
     "magnitude" : 0.52,
-    "latitude" : 33.29783,
-    "longitude" : -116.76767,
-    "depthKm" : 10.31,
-    "timestampEpochMs" : 1796445198230,
+    "latitude" : 33.29733,
+    "longitude" : -116.7675,
+    "depthKm" : 10.5,
+    "timestampEpochMs" : 1796445198210,
     "severity" : "LOW",
     "reasons" : [ "Within 74.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "12 km SE of Anza, CA",
     "magnitude" : 0.46,
-    "latitude" : 33.481,
-    "longitude" : -116.57833,
-    "depthKm" : 8.98,
-    "timestampEpochMs" : 1796432591450,
+    "latitude" : 33.478,
+    "longitude" : -116.5755,
+    "depthKm" : 9.13,
+    "timestampEpochMs" : 1796432591390,
     "severity" : "LOW",
-    "reasons" : [ "Within 100.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 100.8 km of target (32.7157, -117.1611) <= 250 km" ]
   } ]
 }
