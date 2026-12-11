@@ -1,59 +1,86 @@
 {
-  "generatedAtUtc" : "2026-12-11T02:28:08Z",
+  "generatedAtUtc" : "2026-12-11T18:37:12Z",
   "alerts" : [ {
-    "place" : "Pulau Pulau Tanimbar, Indonesia",
+    "place" : "238 km W of Adak, Alaska",
     "magnitude" : 5.1,
-    "latitude" : -7.9559,
-    "longitude" : 130.2902,
+    "latitude" : 51.6345,
+    "longitude" : 179.9356,
     "depthKm" : 10.0,
-    "timestampEpochMs" : 1796919733584,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M5.1 >= M4.5" ]
+    "timestampEpochMs" : 1796995200264,
+    "severity" : "CRITICAL",
+    "reasons" : [ "Magnitude M5.1 >= M4.5", "Tsunami flag set by USGS" ]
   }, {
-    "place" : "110 km E of Gualaquiza, Ecuador",
+    "place" : "8 km NNW of Minto, Alaska",
+    "magnitude" : 5.2,
+    "latitude" : 65.228,
+    "longitude" : -149.4,
+    "depthKm" : 5.0,
+    "timestampEpochMs" : 1796965244616,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.2 >= M4.5" ]
+  }, {
+    "place" : "104 km E of Tomioka, Japan",
+    "magnitude" : 5.0,
+    "latitude" : 37.2411,
+    "longitude" : 142.1856,
+    "depthKm" : 29.626,
+    "timestampEpochMs" : 1797004409259,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.0 >= M4.5" ]
+  }, {
+    "place" : "77 km ENE of Mutsu, Japan",
+    "magnitude" : 5.0,
+    "latitude" : 41.6642,
+    "longitude" : 141.998,
+    "depthKm" : 88.951,
+    "timestampEpochMs" : 1796993902665,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.0 >= M4.5" ]
+  }, {
+    "place" : "81 km S of Panguna, Papua New Guinea",
+    "magnitude" : 5.0,
+    "latitude" : -7.0379,
+    "longitude" : 155.3498,
+    "depthKm" : 35.0,
+    "timestampEpochMs" : 1796955427302,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.0 >= M4.5" ]
+  }, {
+    "place" : "120 km SSE of Sarangani, Philippines",
     "magnitude" : 4.9,
-    "latitude" : -3.3682,
-    "longitude" : -77.5909,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1796908591602,
+    "latitude" : 4.3731,
+    "longitude" : 125.8271,
+    "depthKm" : 88.826,
+    "timestampEpochMs" : 1797006295582,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
-    "place" : "269 km ESE of Attu Station, Alaska",
-    "magnitude" : 4.9,
-    "latitude" : 51.5729,
-    "longitude" : 176.5344,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1796888382678,
+    "place" : "53 km E of Onagawa Chō, Japan",
+    "magnitude" : 4.8,
+    "latitude" : 38.4865,
+    "longitude" : 142.0541,
+    "depthKm" : 55.523,
+    "timestampEpochMs" : 1796974824492,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.9 >= M4.5" ]
+    "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
-    "place" : "227 km NW of Port-Olry, Vanuatu",
-    "magnitude" : 4.9,
-    "latitude" : -13.8232,
-    "longitude" : 165.3717,
+    "place" : "16 km ESE of Shi Yomi, India",
+    "magnitude" : 4.8,
+    "latitude" : 28.4659,
+    "longitude" : 94.5294,
     "depthKm" : 10.0,
-    "timestampEpochMs" : 1796879388093,
+    "timestampEpochMs" : 1796968014753,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.9 >= M4.5" ]
+    "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
-    "place" : "296 km S of Aqqan, China",
-    "magnitude" : 4.7,
-    "latitude" : 33.8244,
-    "longitude" : 82.4206,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1796925672412,
+    "place" : "south of the Fiji Islands",
+    "magnitude" : 4.6,
+    "latitude" : -23.8559,
+    "longitude" : 179.3795,
+    "depthKm" : 601.711,
+    "timestampEpochMs" : 1796958680345,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
-  }, {
-    "place" : "44 km WNW of San Antonio de los Cobres, Argentina",
-    "magnitude" : 4.7,
-    "latitude" : -24.0022,
-    "longitude" : -66.6829,
-    "depthKm" : 192.303,
-    "timestampEpochMs" : 1796921807800,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
+    "reasons" : [ "Magnitude M4.6 >= M4.5" ]
   }, {
     "place" : "19 km ENE of Caraballeda, Venezuela",
     "magnitude" : 4.6,
@@ -64,41 +91,23 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.6 >= M4.5" ]
   }, {
-    "place" : "289 km ESE of Levuka, Fiji",
+    "place" : "Kuril Islands",
     "magnitude" : 4.5,
-    "latitude" : -18.8971,
-    "longitude" : -178.0828,
-    "depthKm" : 504.956,
-    "timestampEpochMs" : 1796900678707,
+    "latitude" : 46.2334,
+    "longitude" : 153.2088,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1796953472297,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
-    "place" : "26 km WNW of Ludlow, CA",
-    "magnitude" : 3.78,
-    "latitude" : 34.8465,
-    "longitude" : -116.3995,
-    "depthKm" : 1.61,
-    "timestampEpochMs" : 1796872175040,
-    "severity" : "LOW",
-    "reasons" : [ "Within 247.2 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "26 km WNW of Ludlow, CA",
-    "magnitude" : 2.13,
-    "latitude" : 34.848,
-    "longitude" : -116.398,
-    "depthKm" : 2.67,
-    "timestampEpochMs" : 1796872405980,
-    "severity" : "LOW",
-    "reasons" : [ "Within 247.4 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "9 km WSW of Manhattan Beach, CA",
-    "magnitude" : 1.92,
-    "latitude" : 33.8585,
-    "longitude" : -118.49817,
-    "depthKm" : 10.8,
-    "timestampEpochMs" : 1796926527280,
+    "magnitude" : 2.1,
+    "latitude" : 33.86,
+    "longitude" : -118.50367,
+    "depthKm" : 11.86,
+    "timestampEpochMs" : 1797011139700,
     "severity" : "LOW",
-    "reasons" : [ "Within 177.7 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 178.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "13 km SSW of Lucerne Valley, CA",
     "magnitude" : 1.84,
@@ -109,95 +118,59 @@
     "severity" : "LOW",
     "reasons" : [ "Within 180.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "26 km WNW of Ludlow, CA",
-    "magnitude" : 1.84,
-    "latitude" : 34.84767,
-    "longitude" : -116.39933,
-    "depthKm" : 1.78,
-    "timestampEpochMs" : 1796889871730,
+    "place" : "6 km WSW of Manhattan Beach, CA",
+    "magnitude" : 1.59,
+    "latitude" : 33.862,
+    "longitude" : -118.47133,
+    "depthKm" : 10.95,
+    "timestampEpochMs" : 1796956454000,
     "severity" : "LOW",
-    "reasons" : [ "Within 247.3 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 176.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "26 km NW of Ocotillo, CA",
-    "magnitude" : 1.76,
-    "latitude" : 32.87167,
-    "longitude" : -116.2245,
-    "depthKm" : 10.86,
-    "timestampEpochMs" : 1796908101610,
+    "place" : "2 km W of Lakewood, CA",
+    "magnitude" : 1.52,
+    "latitude" : 33.8515,
+    "longitude" : -118.15217,
+    "depthKm" : 11.75,
+    "timestampEpochMs" : 1796976062500,
     "severity" : "LOW",
-    "reasons" : [ "Within 89.2 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 156.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "1 km NE of Lakewood, CA",
-    "magnitude" : 1.76,
-    "latitude" : 33.86067,
-    "longitude" : -118.12467,
-    "depthKm" : 11.58,
-    "timestampEpochMs" : 1796875661430,
+    "place" : "4 km SSW of Westwood, CA",
+    "magnitude" : 1.38,
+    "latitude" : 34.02533,
+    "longitude" : -118.446,
+    "depthKm" : 8.97,
+    "timestampEpochMs" : 1796976859180,
     "severity" : "LOW",
-    "reasons" : [ "Within 155.7 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 188.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "11 km WSW of Manhattan Beach, CA",
-    "magnitude" : 1.71,
-    "latitude" : 33.83667,
-    "longitude" : -118.51833,
-    "depthKm" : 11.24,
-    "timestampEpochMs" : 1796884025170,
+    "place" : "5 km SSE of Idyllwild, CA",
+    "magnitude" : 1.35,
+    "latitude" : 33.69267,
+    "longitude" : -116.70617,
+    "depthKm" : 17.41,
+    "timestampEpochMs" : 1797001395560,
     "severity" : "LOW",
-    "reasons" : [ "Within 177.4 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 116.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "26 km WNW of Ludlow, CA",
-    "magnitude" : 1.54,
-    "latitude" : 34.84867,
-    "longitude" : -116.40233,
-    "depthKm" : 1.9,
-    "timestampEpochMs" : 1796877197980,
+    "place" : "2 km N of Colton, CA",
+    "magnitude" : 1.26,
+    "latitude" : 34.09483,
+    "longitude" : -117.315,
+    "depthKm" : 16.85,
+    "timestampEpochMs" : 1796975888970,
     "severity" : "LOW",
-    "reasons" : [ "Within 247.3 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 154.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "9 km SW of Idyllwild, CA",
-    "magnitude" : 1.37,
-    "latitude" : 33.685,
-    "longitude" : -116.78567,
-    "depthKm" : 14.73,
-    "timestampEpochMs" : 1796872299400,
+    "place" : "7 km ESE of Chula Vista, CA",
+    "magnitude" : 1.05,
+    "latitude" : 32.60833,
+    "longitude" : -116.98233,
+    "depthKm" : 3.28,
+    "timestampEpochMs" : 1797008562940,
     "severity" : "LOW",
-    "reasons" : [ "Within 113.3 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "18 km ESE of Ocotillo, CA",
-    "magnitude" : 1.24,
-    "latitude" : 32.69783,
-    "longitude" : -115.80183,
-    "depthKm" : 8.57,
-    "timestampEpochMs" : 1796914468990,
-    "severity" : "LOW",
-    "reasons" : [ "Within 127.2 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "26 km NW of Ocotillo, CA",
-    "magnitude" : 1.22,
-    "latitude" : 32.8725,
-    "longitude" : -116.2205,
-    "depthKm" : 10.64,
-    "timestampEpochMs" : 1796908047980,
-    "severity" : "LOW",
-    "reasons" : [ "Within 89.6 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "5 km ENE of Westmorland, CA",
-    "magnitude" : 1.17,
-    "latitude" : 33.05933,
-    "longitude" : -115.57367,
-    "depthKm" : 9.78,
-    "timestampEpochMs" : 1796901967530,
-    "severity" : "LOW",
-    "reasons" : [ "Within 153.1 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "7 km W of Big Bear Lake, CA",
-    "magnitude" : 1.14,
-    "latitude" : 34.24867,
-    "longitude" : -116.99233,
-    "depthKm" : 3.64,
-    "timestampEpochMs" : 1796882330930,
-    "severity" : "LOW",
-    "reasons" : [ "Within 171.2 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 20.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "5 km NW of Mira Loma, CA",
     "magnitude" : 0.99,
@@ -208,23 +181,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 150.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "4 km NNE of Chatsworth, CA",
-    "magnitude" : 0.97,
-    "latitude" : 34.29,
-    "longitude" : -118.57817,
-    "depthKm" : 13.39,
-    "timestampEpochMs" : 1796897335850,
+    "place" : "1 km ENE of Yucaipa, CA",
+    "magnitude" : 0.98,
+    "latitude" : 34.037,
+    "longitude" : -117.03217,
+    "depthKm" : 17.52,
+    "timestampEpochMs" : 1797006915830,
     "severity" : "LOW",
-    "reasons" : [ "Within 218.9 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "26 km NW of Ocotillo, CA",
-    "magnitude" : 0.87,
-    "latitude" : 32.88383,
-    "longitude" : -116.2145,
-    "depthKm" : 12.2,
-    "timestampEpochMs" : 1796904224710,
-    "severity" : "LOW",
-    "reasons" : [ "Within 90.4 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 147.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "3 km E of Moreno Valley, CA",
     "magnitude" : 0.86,
@@ -235,14 +199,23 @@
     "severity" : "LOW",
     "reasons" : [ "Within 134.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "10 km ENE of Ocotillo Wells, CA",
-    "magnitude" : 0.84,
-    "latitude" : 33.18383,
-    "longitude" : -116.04133,
-    "depthKm" : 5.71,
-    "timestampEpochMs" : 1796925683440,
+    "place" : "10 km NNW of Upland, CA",
+    "magnitude" : 0.83,
+    "latitude" : 34.18933,
+    "longitude" : -117.674,
+    "depthKm" : 8.39,
+    "timestampEpochMs" : 1796978670760,
     "severity" : "LOW",
-    "reasons" : [ "Within 116.7 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 170.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "9 km SW of Morongo Valley, CA",
+    "magnitude" : 0.82,
+    "latitude" : 33.97933,
+    "longitude" : -116.63633,
+    "depthKm" : 15.47,
+    "timestampEpochMs" : 1796978246580,
+    "severity" : "LOW",
+    "reasons" : [ "Within 148.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "7 km SW of Anza, CA",
     "magnitude" : 0.71,
@@ -253,15 +226,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 97.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "6 km N of Lake Henshaw, CA",
-    "magnitude" : 0.71,
-    "latitude" : 33.29883,
-    "longitude" : -116.76967,
-    "depthKm" : 10.62,
-    "timestampEpochMs" : 1796882801580,
-    "severity" : "LOW",
-    "reasons" : [ "Within 74.4 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "7 km WNW of Lake Elsinore, CA",
     "magnitude" : 0.69,
     "latitude" : 33.68617,
@@ -271,32 +235,23 @@
     "severity" : "LOW",
     "reasons" : [ "Within 110.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "14 km ESE of Julian, CA",
+    "place" : "6 km SSW of Pearblossom, CA",
     "magnitude" : 0.68,
-    "latitude" : 33.0425,
-    "longitude" : -116.45417,
-    "depthKm" : 8.15,
-    "timestampEpochMs" : 1796886758050,
+    "latitude" : 34.45617,
+    "longitude" : -117.9325,
+    "depthKm" : 10.29,
+    "timestampEpochMs" : 1796958186330,
     "severity" : "LOW",
-    "reasons" : [ "Within 75.4 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 206.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "22 km SSW of Ocotillo Wells, CA",
-    "magnitude" : 0.62,
-    "latitude" : 32.9675,
-    "longitude" : -116.25083,
-    "depthKm" : 12.33,
-    "timestampEpochMs" : 1796892383460,
+    "place" : "10 km SSE of Idyllwild, CA",
+    "magnitude" : 0.66,
+    "latitude" : 33.657,
+    "longitude" : -116.69183,
+    "depthKm" : 15.71,
+    "timestampEpochMs" : 1796992443470,
     "severity" : "LOW",
-    "reasons" : [ "Within 89.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "14 km S of Valle Vista, CA",
-    "magnitude" : 0.6,
-    "latitude" : 33.6245,
-    "longitude" : -116.869,
-    "depthKm" : 18.35,
-    "timestampEpochMs" : 1796880194640,
-    "severity" : "LOW",
-    "reasons" : [ "Within 104.6 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 113.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "21 km SSW of La Quinta, CA",
     "magnitude" : 0.58,
@@ -307,40 +262,31 @@
     "severity" : "LOW",
     "reasons" : [ "Within 111.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "4 km WSW of Anza, CA",
-    "magnitude" : 0.48,
-    "latitude" : 33.53417,
-    "longitude" : -116.71133,
-    "depthKm" : 5.85,
-    "timestampEpochMs" : 1796904305650,
+    "place" : "10 km SW of Anza, CA",
+    "magnitude" : 0.52,
+    "latitude" : 33.48633,
+    "longitude" : -116.75017,
+    "depthKm" : 9.95,
+    "timestampEpochMs" : 1797002565140,
     "severity" : "LOW",
-    "reasons" : [ "Within 100.2 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 93.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "3 km WSW of Anza, CA",
-    "magnitude" : 0.46,
-    "latitude" : 33.53933,
-    "longitude" : -116.70417,
-    "depthKm" : 6.47,
-    "timestampEpochMs" : 1796905014190,
+    "place" : "12 km S of Anza, CA",
+    "magnitude" : 0.47,
+    "latitude" : 33.44667,
+    "longitude" : -116.669,
+    "depthKm" : 2.44,
+    "timestampEpochMs" : 1796975106090,
     "severity" : "LOW",
-    "reasons" : [ "Within 101.0 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 93.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "7 km WNW of Anza, CA",
-    "magnitude" : 0.43,
-    "latitude" : 33.57833,
-    "longitude" : -116.74283,
-    "depthKm" : 11.22,
-    "timestampEpochMs" : 1796887917100,
+    "place" : "12 km W of Anza, CA",
+    "magnitude" : 0.3,
+    "latitude" : 33.569,
+    "longitude" : -116.8015,
+    "depthKm" : 6.04,
+    "timestampEpochMs" : 1796961965490,
     "severity" : "LOW",
-    "reasons" : [ "Within 103.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "9 km SE of Winchester, CA",
-    "magnitude" : 0.29,
-    "latitude" : 33.64833,
-    "longitude" : -117.01117,
-    "depthKm" : 12.47,
-    "timestampEpochMs" : 1796901068390,
-    "severity" : "LOW",
-    "reasons" : [ "Within 104.6 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 100.6 km of target (32.7157, -117.1611) <= 250 km" ]
   } ]
 }
