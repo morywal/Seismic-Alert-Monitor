@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc" : "2026-12-17T23:28:41Z",
+  "generatedAtUtc" : "2026-12-18T02:40:14Z",
   "alerts" : [ {
     "place" : "80 km N of Ruteng, Indonesia",
     "magnitude" : 5.1,
@@ -18,15 +18,6 @@
     "timestampEpochMs" : 1797495527039,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.0 >= M4.5" ]
-  }, {
-    "place" : "55 km ENE of Ossora, Russia",
-    "magnitude" : 4.9,
-    "latitude" : 59.4585,
-    "longitude" : 163.9458,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1797464219391,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
     "place" : "South Sandwich Islands region",
     "magnitude" : 4.8,
@@ -63,6 +54,15 @@
     "timestampEpochMs" : 1797499676952,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.7 >= M4.5" ]
+  }, {
+    "place" : "277 km SSW of Ambon, Indonesia",
+    "magnitude" : 4.5,
+    "latitude" : -5.932,
+    "longitude" : 127.0568,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1797558056707,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
     "place" : "Bonin Islands, Japan region",
     "magnitude" : 4.5,
@@ -126,15 +126,6 @@
     "timestampEpochMs" : 1797477404530,
     "severity" : "LOW",
     "reasons" : [ "Within 134.1 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "38 km ENE of Ensenada, B.C., MX",
-    "magnitude" : 1.81,
-    "latitude" : 31.959,
-    "longitude" : -116.229,
-    "depthKm" : 13.64,
-    "timestampEpochMs" : 1797472978040,
-    "severity" : "LOW",
-    "reasons" : [ "Within 121.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "15 km WSW of Westmorland, CA",
     "magnitude" : 1.74,
@@ -262,6 +253,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 150.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "2 km S of Loma Linda, CA",
+    "magnitude" : 1.0,
+    "latitude" : 34.034,
+    "longitude" : -117.25933,
+    "depthKm" : 4.78,
+    "timestampEpochMs" : 1797551620300,
+    "severity" : "LOW",
+    "reasons" : [ "Within 146.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "13 km NNE of Banning, CA",
     "magnitude" : 0.99,
     "latitude" : 34.03333,
@@ -297,6 +297,15 @@
     "timestampEpochMs" : 1797506328330,
     "severity" : "LOW",
     "reasons" : [ "Within 157.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "8 km SW of Anza, CA",
+    "magnitude" : 0.89,
+    "latitude" : 33.51367,
+    "longitude" : -116.73917,
+    "depthKm" : 3.75,
+    "timestampEpochMs" : 1797551986980,
+    "severity" : "LOW",
+    "reasons" : [ "Within 97.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "14 km ESE of Anza, CA",
     "magnitude" : 0.89,
@@ -370,15 +379,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 108.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "9 km SW of Idyllwild, CA",
-    "magnitude" : 0.63,
-    "latitude" : 33.6805,
-    "longitude" : -116.7845,
-    "depthKm" : 15.84,
-    "timestampEpochMs" : 1797472187110,
-    "severity" : "LOW",
-    "reasons" : [ "Within 112.9 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "3 km WSW of Anza, CA",
     "magnitude" : 0.56,
     "latitude" : 33.53867,
@@ -414,6 +414,15 @@
     "timestampEpochMs" : 1797496798540,
     "severity" : "LOW",
     "reasons" : [ "Within 109.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "3 km SW of Anza, CA",
+    "magnitude" : 0.31,
+    "latitude" : 33.53833,
+    "longitude" : -116.70283,
+    "depthKm" : 5.66,
+    "timestampEpochMs" : 1797553271150,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "4 km WSW of Anza, CA",
     "magnitude" : 0.16,
