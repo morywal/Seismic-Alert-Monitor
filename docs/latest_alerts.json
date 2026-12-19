@@ -1,6 +1,15 @@
 {
-  "generatedAtUtc" : "2026-12-19T19:39:11Z",
+  "generatedAtUtc" : "2026-12-19T22:52:59Z",
   "alerts" : [ {
+    "place" : "34 km ESE of Erciş, Turkey",
+    "magnitude" : 5.8,
+    "latitude" : 38.91,
+    "longitude" : 43.7259,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1797716182332,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.8 >= M4.5" ]
+  }, {
     "place" : "252 km SE of Masohi, Indonesia",
     "magnitude" : 5.7,
     "latitude" : -5.059,
@@ -10,30 +19,12 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.7 >= M4.5" ]
   }, {
-    "place" : "244 km N of Saipan, Northern Mariana Islands",
-    "magnitude" : 5.6,
-    "latitude" : 17.4092,
-    "longitude" : 145.9585,
-    "depthKm" : 112.588,
-    "timestampEpochMs" : 1797632892078,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M5.6 >= M4.5" ]
-  }, {
     "place" : "56 km S of Champerico, Guatemala",
     "magnitude" : 5.5,
     "latitude" : 13.7809,
     "longitude" : -91.9133,
     "depthKm" : 35.0,
     "timestampEpochMs" : 1797656206701,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M5.5 >= M4.5" ]
-  }, {
-    "place" : "central Mid-Atlantic Ridge",
-    "magnitude" : 5.5,
-    "latitude" : 0.7752,
-    "longitude" : -26.5406,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1797622975695,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.5 >= M4.5" ]
   }, {
@@ -46,30 +37,12 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.3 >= M4.5" ]
   }, {
-    "place" : "100 km W of El Aguilar, Argentina",
-    "magnitude" : 5.1,
-    "latitude" : -23.1934,
-    "longitude" : -66.6654,
-    "depthKm" : 202.816,
-    "timestampEpochMs" : 1797633497823,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M5.1 >= M4.5" ]
-  }, {
     "place" : "central Mid-Atlantic Ridge",
     "magnitude" : 5.0,
     "latitude" : 1.0695,
     "longitude" : -26.4298,
     "depthKm" : 10.0,
     "timestampEpochMs" : 1797634813875,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M5.0 >= M4.5" ]
-  }, {
-    "place" : "57 km WSW of Puerto Madero, Mexico",
-    "magnitude" : 5.0,
-    "latitude" : 14.553,
-    "longitude" : -92.9272,
-    "depthKm" : 86.06,
-    "timestampEpochMs" : 1797631883794,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.0 >= M4.5" ]
   }, {
@@ -91,6 +64,15 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
+    "place" : "181 km SSW of Severo-Kuril’sk, Russia",
+    "magnitude" : 4.7,
+    "latitude" : 49.1678,
+    "longitude" : 155.1675,
+    "depthKm" : 61.97,
+    "timestampEpochMs" : 1797713599061,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
+  }, {
     "place" : "43 km SE of Astypálaia, Greece",
     "magnitude" : 4.6,
     "latitude" : 36.2756,
@@ -109,14 +91,14 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.6 >= M4.5" ]
   }, {
-    "place" : "117 km SSW of Labuan, Indonesia",
-    "magnitude" : 4.6,
-    "latitude" : -7.3562,
-    "longitude" : 105.42,
-    "depthKm" : 18.312,
-    "timestampEpochMs" : 1797624122834,
+    "place" : "105 km SSE of Lata, Solomon Islands",
+    "magnitude" : 4.5,
+    "latitude" : -11.6288,
+    "longitude" : 166.0975,
+    "depthKm" : 74.967,
+    "timestampEpochMs" : 1797717375341,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.6 >= M4.5" ]
+    "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
     "place" : "Kermadec Islands, New Zealand",
     "magnitude" : 4.5,
@@ -151,15 +133,6 @@
     "longitude" : -91.7017,
     "depthKm" : 35.0,
     "timestampEpochMs" : 1797658973637,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.5 >= M4.5" ]
-  }, {
-    "place" : "123 km SW of Puerto Madero, Mexico",
-    "magnitude" : 4.5,
-    "latitude" : 13.9309,
-    "longitude" : -93.2239,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1797631527314,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
@@ -307,15 +280,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 95.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "1 km NNW of Universal City, CA",
-    "magnitude" : 1.31,
-    "latitude" : 34.15,
-    "longitude" : -118.36017,
-    "depthKm" : 14.16,
-    "timestampEpochMs" : 1797630417270,
-    "severity" : "LOW",
-    "reasons" : [ "Within 194.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "6 km S of Idyllwild, CA",
     "magnitude" : 1.26,
     "latitude" : 33.68383,
@@ -334,15 +298,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 106.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "4 km WSW of Idyllwild, CA",
-    "magnitude" : 1.23,
-    "latitude" : 33.7185,
-    "longitude" : -116.75917,
-    "depthKm" : 18.08,
-    "timestampEpochMs" : 1797624221290,
-    "severity" : "LOW",
-    "reasons" : [ "Within 117.6 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "17 km SE of Anza, CA",
     "magnitude" : 1.2,
     "latitude" : 33.444,
@@ -351,15 +306,6 @@
     "timestampEpochMs" : 1797658380540,
     "severity" : "LOW",
     "reasons" : [ "Within 99.2 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "6 km ENE of San Diego, CA",
-    "magnitude" : 1.19,
-    "latitude" : 32.80583,
-    "longitude" : -117.09133,
-    "depthKm" : 5.94,
-    "timestampEpochMs" : 1797630376520,
-    "severity" : "LOW",
-    "reasons" : [ "Within 12.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "2 km N of Colton, CA",
     "magnitude" : 1.16,
@@ -451,6 +397,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 73.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "3 km N of Big Bear City, CA",
+    "magnitude" : 0.96,
+    "latitude" : 34.28583,
+    "longitude" : -116.84567,
+    "depthKm" : 7.77,
+    "timestampEpochMs" : 1797709635170,
+    "severity" : "LOW",
+    "reasons" : [ "Within 177.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "23 km NNW of Borrego Springs, CA",
     "magnitude" : 0.96,
     "latitude" : 33.46067,
@@ -478,6 +433,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 109.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "11 km SW of Morongo Valley, CA",
+    "magnitude" : 0.92,
+    "latitude" : 33.973,
+    "longitude" : -116.659,
+    "depthKm" : 10.6,
+    "timestampEpochMs" : 1797712161020,
+    "severity" : "LOW",
+    "reasons" : [ "Within 147.4 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "5 km E of Calimesa, CA",
     "magnitude" : 0.91,
     "latitude" : 33.9865,
@@ -486,6 +450,24 @@
     "timestampEpochMs" : 1797703115210,
     "severity" : "LOW",
     "reasons" : [ "Within 142.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "10 km SW of Anza, CA",
+    "magnitude" : 0.84,
+    "latitude" : 33.49783,
+    "longitude" : -116.75867,
+    "depthKm" : 15.04,
+    "timestampEpochMs" : 1797719525530,
+    "severity" : "LOW",
+    "reasons" : [ "Within 94.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "8 km SW of Beaumont, CA",
+    "magnitude" : 0.82,
+    "latitude" : 33.88633,
+    "longitude" : -117.05217,
+    "depthKm" : 16.24,
+    "timestampEpochMs" : 1797719397350,
+    "severity" : "LOW",
+    "reasons" : [ "Within 130.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "20 km NNE of Indio, CA",
     "magnitude" : 0.78,
