@@ -1,15 +1,6 @@
 {
-  "generatedAtUtc" : "2026-12-20T22:13:12Z",
+  "generatedAtUtc" : "2026-12-21T01:30:37Z",
   "alerts" : [ {
-    "place" : "South Sandwich Islands region",
-    "magnitude" : 5.8,
-    "latitude" : -60.9289,
-    "longitude" : -23.2279,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1797728418662,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M5.8 >= M4.5" ]
-  }, {
     "place" : "northern Mid-Atlantic Ridge",
     "magnitude" : 5.4,
     "latitude" : 45.951,
@@ -64,12 +55,12 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
-    "place" : "43 km S of Guisa, Cuba",
+    "place" : "149 km NW of Puerto Villamil, Ecuador",
     "magnitude" : 4.8,
-    "latitude" : 19.8674,
-    "longitude" : -76.6138,
+    "latitude" : -0.1152,
+    "longitude" : -92.0143,
     "depthKm" : 10.0,
-    "timestampEpochMs" : 1797726764682,
+    "timestampEpochMs" : 1797811579993,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
@@ -97,15 +88,6 @@
     "longitude" : 58.5184,
     "depthKm" : 10.0,
     "timestampEpochMs" : 1797739396056,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
-  }, {
-    "place" : "57 km SW of Port-Vila, Vanuatu",
-    "magnitude" : 4.7,
-    "latitude" : -18.1242,
-    "longitude" : 167.9554,
-    "depthKm" : 35.0,
-    "timestampEpochMs" : 1797718673262,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.7 >= M4.5" ]
   }, {
@@ -145,24 +127,6 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
-    "place" : "27 km ENE of Pine Valley, CA",
-    "magnitude" : 2.29,
-    "latitude" : 32.87283,
-    "longitude" : -116.24333,
-    "depthKm" : 8.86,
-    "timestampEpochMs" : 1797726042350,
-    "severity" : "LOW",
-    "reasons" : [ "Within 87.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "12 km WSW of Progreso, B.C., MX",
-    "magnitude" : 2.11,
-    "latitude" : 32.55667,
-    "longitude" : -115.706,
-    "depthKm" : 7.46,
-    "timestampEpochMs" : 1797722178820,
-    "severity" : "LOW",
-    "reasons" : [ "Within 137.4 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "15 km N of Delta, B.C., MX",
     "magnitude" : 1.94,
     "latitude" : 32.48533,
@@ -171,15 +135,6 @@
     "timestampEpochMs" : 1797792540150,
     "severity" : "LOW",
     "reasons" : [ "Within 185.2 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "9 km WSW of Hermosa Beach, CA",
-    "magnitude" : 1.67,
-    "latitude" : 33.83817,
-    "longitude" : -118.49233,
-    "depthKm" : 12.23,
-    "timestampEpochMs" : 1797727710590,
-    "severity" : "LOW",
-    "reasons" : [ "Within 175.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "4 km WSW of Anza, CA",
     "magnitude" : 1.65,
@@ -217,15 +172,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 151.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "8 km WSW of Hermosa Beach, CA",
-    "magnitude" : 1.48,
-    "latitude" : 33.8345,
-    "longitude" : -118.479,
-    "depthKm" : 12.55,
-    "timestampEpochMs" : 1797727683810,
-    "severity" : "LOW",
-    "reasons" : [ "Within 174.6 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "2 km E of Llano, CA",
     "magnitude" : 1.46,
     "latitude" : 34.492,
@@ -253,6 +199,24 @@
     "severity" : "LOW",
     "reasons" : [ "Within 38.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "4 km W of Lake Elsinore, CA",
+    "magnitude" : 1.24,
+    "latitude" : 33.66717,
+    "longitude" : -117.367,
+    "depthKm" : 10.11,
+    "timestampEpochMs" : 1797816176770,
+    "severity" : "LOW",
+    "reasons" : [ "Within 107.5 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "3 km NE of Colton, CA",
+    "magnitude" : 1.15,
+    "latitude" : 34.09467,
+    "longitude" : -117.29233,
+    "depthKm" : 14.65,
+    "timestampEpochMs" : 1797816262410,
+    "severity" : "LOW",
+    "reasons" : [ "Within 153.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "8 km NNW of Progreso, B.C., MX",
     "magnitude" : 1.15,
     "latitude" : 32.64633,
@@ -271,14 +235,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 195.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "6 km E of Borrego Springs, CA",
+    "place" : "8 km W of Big Bear Lake, CA",
     "magnitude" : 1.06,
-    "latitude" : 33.24883,
-    "longitude" : -116.3105,
-    "depthKm" : 9.14,
-    "timestampEpochMs" : 1797722994390,
+    "latitude" : 34.24767,
+    "longitude" : -116.9935,
+    "depthKm" : 3.89,
+    "timestampEpochMs" : 1797804797160,
     "severity" : "LOW",
-    "reasons" : [ "Within 99.0 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 171.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "6 km SW of Anza, CA",
     "magnitude" : 1.04,
@@ -298,23 +262,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 94.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "8 km SW of Anza, CA",
-    "magnitude" : 1.02,
-    "latitude" : 33.51067,
-    "longitude" : -116.74067,
-    "depthKm" : 4.11,
-    "timestampEpochMs" : 1797721749520,
+    "place" : "8 km W of Big Bear Lake, CA",
+    "magnitude" : 0.94,
+    "latitude" : 34.248,
+    "longitude" : -116.9955,
+    "depthKm" : 3.9,
+    "timestampEpochMs" : 1797804774490,
     "severity" : "LOW",
-    "reasons" : [ "Within 96.7 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "22 km ENE of Pine Valley, CA",
-    "magnitude" : 0.93,
-    "latitude" : 32.92667,
-    "longitude" : -116.3335,
-    "depthKm" : 13.45,
-    "timestampEpochMs" : 1797728178480,
-    "severity" : "LOW",
-    "reasons" : [ "Within 80.8 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 171.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "20 km WNW of Progreso, B.C., MX",
     "magnitude" : 0.92,
@@ -342,15 +297,6 @@
     "timestampEpochMs" : 1797757240040,
     "severity" : "LOW",
     "reasons" : [ "Within 94.3 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "10 km SW of Anza, CA",
-    "magnitude" : 0.84,
-    "latitude" : 33.49983,
-    "longitude" : -116.758,
-    "depthKm" : 15.11,
-    "timestampEpochMs" : 1797719525520,
-    "severity" : "LOW",
-    "reasons" : [ "Within 94.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "21 km ESE of Anza, CA",
     "magnitude" : 0.82,
@@ -387,15 +333,6 @@
     "timestampEpochMs" : 1797731784080,
     "severity" : "LOW",
     "reasons" : [ "Within 112.3 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "8 km SW of Beaumont, CA",
-    "magnitude" : 0.82,
-    "latitude" : 33.88617,
-    "longitude" : -117.052,
-    "depthKm" : 15.74,
-    "timestampEpochMs" : 1797719397370,
-    "severity" : "LOW",
-    "reasons" : [ "Within 130.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "26 km ENE of Pine Valley, CA",
     "magnitude" : 0.73,
