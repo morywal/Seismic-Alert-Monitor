@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc" : "2026-12-22T14:54:10Z",
+  "generatedAtUtc" : "2026-12-22T20:44:41Z",
   "alerts" : [ {
     "place" : "54 km W of Atka, Alaska",
     "magnitude" : 5.5,
@@ -10,23 +10,23 @@
     "severity" : "CRITICAL",
     "reasons" : [ "Magnitude M5.5 >= M4.5", "Tsunami flag set by USGS" ]
   }, {
-    "place" : "89 km WNW of Elfin Cove, Alaska",
-    "magnitude" : 4.2,
-    "latitude" : 58.571,
-    "longitude" : -137.702,
-    "depthKm" : 5.0,
-    "timestampEpochMs" : 1797881250289,
-    "severity" : "CRITICAL",
-    "reasons" : [ "Tsunami flag set by USGS" ]
-  }, {
-    "place" : "Izu Islands, Japan region",
-    "magnitude" : 5.1,
-    "latitude" : 29.1149,
-    "longitude" : 141.4622,
-    "depthKm" : 54.115,
-    "timestampEpochMs" : 1797879331717,
+    "place" : "120 km S of Akureyri, Iceland",
+    "magnitude" : 5.4,
+    "latitude" : 64.6137,
+    "longitude" : -17.7905,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1797961411332,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M5.1 >= M4.5" ]
+    "reasons" : [ "Magnitude M5.4 >= M4.5" ]
+  }, {
+    "place" : "229 km SE of Hihifo, Tonga",
+    "magnitude" : 5.2,
+    "latitude" : -17.2391,
+    "longitude" : -172.1082,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1797970868767,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.2 >= M4.5" ]
   }, {
     "place" : "111 km SW of Bandar Lampung, Indonesia",
     "magnitude" : 5.0,
@@ -55,14 +55,14 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
-    "place" : "28 km W of Liuli, Tanzania",
-    "magnitude" : 4.9,
-    "latitude" : -11.1023,
-    "longitude" : 34.3729,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1797871985186,
+    "place" : "2 km WNW of Agrón, Spain",
+    "magnitude" : 4.8,
+    "latitude" : 37.0406,
+    "longitude" : -3.8537,
+    "depthKm" : 7.412,
+    "timestampEpochMs" : 1797957155699,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.9 >= M4.5" ]
+    "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
     "place" : "56 km ESE of Neiafu, Tonga",
     "magnitude" : 4.7,
@@ -73,14 +73,23 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.7 >= M4.5" ]
   }, {
-    "place" : "136 km S of Dampit, Indonesia",
+    "place" : "Carlsberg Ridge",
     "magnitude" : 4.6,
-    "latitude" : -9.4352,
-    "longitude" : 112.8761,
-    "depthKm" : 35.0,
-    "timestampEpochMs" : 1797872202307,
+    "latitude" : -1.3491,
+    "longitude" : 67.6018,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1797957479594,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.6 >= M4.5" ]
+  }, {
+    "place" : "46 km SW of Kandrian, Papua New Guinea",
+    "magnitude" : 4.5,
+    "latitude" : -6.5535,
+    "longitude" : 149.3026,
+    "depthKm" : 68.056,
+    "timestampEpochMs" : 1797951629682,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
     "place" : "203 km ESE of Ust’-Kamchatsk Staryy, Russia",
     "magnitude" : 4.5,
@@ -101,40 +110,31 @@
     "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
     "place" : "3 km SE of Ontario, CA",
-    "magnitude" : 3.08,
-    "latitude" : 34.035,
-    "longitude" : -117.597,
-    "depthKm" : 3.37,
-    "timestampEpochMs" : 1797932183380,
+    "magnitude" : 2.96,
+    "latitude" : 34.03483,
+    "longitude" : -117.59783,
+    "depthKm" : 3.63,
+    "timestampEpochMs" : 1797932183360,
     "severity" : "LOW",
     "reasons" : [ "Within 152.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "8 km WSW of Manhattan Beach, CA",
-    "magnitude" : 2.07,
-    "latitude" : 33.85867,
-    "longitude" : -118.48933,
-    "depthKm" : 10.43,
-    "timestampEpochMs" : 1797947369260,
+    "magnitude" : 2.14,
+    "latitude" : 33.85383,
+    "longitude" : -118.49183,
+    "depthKm" : 12.26,
+    "timestampEpochMs" : 1797947369100,
     "severity" : "LOW",
-    "reasons" : [ "Within 177.2 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 177.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "14 km NE of Thousand Palms, CA",
-    "magnitude" : 1.93,
-    "latitude" : 33.90583,
-    "longitude" : -116.28233,
-    "depthKm" : 8.37,
-    "timestampEpochMs" : 1797885456720,
+    "place" : "16 km E of Ocotillo, CA",
+    "magnitude" : 1.87,
+    "latitude" : 32.7575,
+    "longitude" : -115.819,
+    "depthKm" : 9.63,
+    "timestampEpochMs" : 1797954168310,
     "severity" : "LOW",
-    "reasons" : [ "Within 155.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "3 km NNE of San Jacinto, CA",
-    "magnitude" : 1.76,
-    "latitude" : 33.80717,
-    "longitude" : -116.9525,
-    "depthKm" : 12.54,
-    "timestampEpochMs" : 1797885492480,
-    "severity" : "LOW",
-    "reasons" : [ "Within 122.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 125.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "15 km NW of Aguanga, CA",
     "magnitude" : 1.65,
@@ -145,32 +145,32 @@
     "severity" : "LOW",
     "reasons" : [ "Within 93.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "1 km NNW of Compton, CA",
+    "place" : "1 km ESE of Compton, CA",
     "magnitude" : 1.51,
-    "latitude" : 33.9075,
-    "longitude" : -118.2255,
-    "depthKm" : 3.05,
-    "timestampEpochMs" : 1797931581460,
+    "latitude" : 33.8925,
+    "longitude" : -118.20967,
+    "depthKm" : 7.97,
+    "timestampEpochMs" : 1797931581420,
     "severity" : "LOW",
-    "reasons" : [ "Within 165.4 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 163.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "24 km SE of Campo, CA",
-    "magnitude" : 1.47,
-    "latitude" : 32.443,
-    "longitude" : -116.3025,
-    "depthKm" : 16.44,
-    "timestampEpochMs" : 1797865198560,
+    "place" : "16 km E of Ocotillo, CA",
+    "magnitude" : 1.42,
+    "latitude" : 32.75417,
+    "longitude" : -115.82383,
+    "depthKm" : 8.52,
+    "timestampEpochMs" : 1797965866230,
     "severity" : "LOW",
-    "reasons" : [ "Within 86.0 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 125.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "9 km SSW of Anza, CA",
-    "magnitude" : 1.44,
-    "latitude" : 33.4855,
-    "longitude" : -116.72033,
-    "depthKm" : 27.24,
-    "timestampEpochMs" : 1797891784110,
+    "place" : "6 km WSW of Fontana, CA",
+    "magnitude" : 1.27,
+    "latitude" : 34.07317,
+    "longitude" : -117.51283,
+    "depthKm" : 10.87,
+    "timestampEpochMs" : 1797966091900,
     "severity" : "LOW",
-    "reasons" : [ "Within 94.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 154.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "5 km SE of Loma Linda, CA",
     "magnitude" : 1.24,
@@ -181,14 +181,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 144.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "3 km SW of Anza, CA",
-    "magnitude" : 1.24,
-    "latitude" : 33.53717,
-    "longitude" : -116.704,
-    "depthKm" : 5.97,
-    "timestampEpochMs" : 1797884799710,
+    "place" : "16 km E of Ocotillo, CA",
+    "magnitude" : 1.23,
+    "latitude" : 32.75967,
+    "longitude" : -115.82383,
+    "depthKm" : 8.29,
+    "timestampEpochMs" : 1797954340980,
     "severity" : "LOW",
-    "reasons" : [ "Within 100.8 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 125.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "10 km NNE of Julian, CA",
     "magnitude" : 1.13,
@@ -198,24 +198,6 @@
     "timestampEpochMs" : 1797928850820,
     "severity" : "LOW",
     "reasons" : [ "Within 74.6 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "6 km NW of San Jacinto, CA",
-    "magnitude" : 1.1,
-    "latitude" : 33.82417,
-    "longitude" : -117.0095,
-    "depthKm" : 13.44,
-    "timestampEpochMs" : 1797865388000,
-    "severity" : "LOW",
-    "reasons" : [ "Within 124.1 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "4 km E of Palomar Observatory, CA",
-    "magnitude" : 1.06,
-    "latitude" : 33.35083,
-    "longitude" : -116.81967,
-    "depthKm" : 6.63,
-    "timestampEpochMs" : 1797883470800,
-    "severity" : "LOW",
-    "reasons" : [ "Within 77.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "5 km SSW of Calimesa, CA",
     "magnitude" : 1.05,
@@ -244,31 +226,22 @@
     "severity" : "LOW",
     "reasons" : [ "Within 111.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "6 km ENE of Anza, CA",
-    "magnitude" : 0.72,
-    "latitude" : 33.56683,
-    "longitude" : -116.60733,
-    "depthKm" : 12.51,
-    "timestampEpochMs" : 1797874190440,
+    "place" : "16 km E of Ocotillo, CA",
+    "magnitude" : 0.7,
+    "latitude" : 32.7555,
+    "longitude" : -115.82767,
+    "depthKm" : 13.25,
+    "timestampEpochMs" : 1797954322100,
     "severity" : "LOW",
-    "reasons" : [ "Within 107.8 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 124.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "4 km WSW of Anza, CA",
-    "magnitude" : 0.47,
-    "latitude" : 33.5395,
-    "longitude" : -116.7065,
-    "depthKm" : 5.12,
-    "timestampEpochMs" : 1797874719060,
+    "place" : "7 km ESE of Valle Vista, CA",
+    "magnitude" : 0.53,
+    "latitude" : 33.7185,
+    "longitude" : -116.8315,
+    "depthKm" : 15.27,
+    "timestampEpochMs" : 1797891784760,
     "severity" : "LOW",
-    "reasons" : [ "Within 100.9 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "4 km WSW of Anza, CA",
-    "magnitude" : 0.31,
-    "latitude" : 33.536,
-    "longitude" : -116.70983,
-    "depthKm" : 5.78,
-    "timestampEpochMs" : 1797869318490,
-    "severity" : "LOW",
-    "reasons" : [ "Within 100.4 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 115.6 km of target (32.7157, -117.1611) <= 250 km" ]
   } ]
 }
