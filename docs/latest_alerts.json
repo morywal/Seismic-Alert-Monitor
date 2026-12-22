@@ -1,6 +1,24 @@
 {
-  "generatedAtUtc" : "2026-12-21T17:45:03Z",
+  "generatedAtUtc" : "2026-12-22T00:17:27Z",
   "alerts" : [ {
+    "place" : "54 km W of Atka, Alaska",
+    "magnitude" : 5.5,
+    "latitude" : 52.2169,
+    "longitude" : -174.9995,
+    "depthKm" : 118.503,
+    "timestampEpochMs" : 1797886024311,
+    "severity" : "CRITICAL",
+    "reasons" : [ "Magnitude M5.5 >= M4.5", "Tsunami flag set by USGS" ]
+  }, {
+    "place" : "89 km WNW of Elfin Cove, Alaska",
+    "magnitude" : 4.2,
+    "latitude" : 58.571,
+    "longitude" : -137.702,
+    "depthKm" : 5.0,
+    "timestampEpochMs" : 1797881250289,
+    "severity" : "CRITICAL",
+    "reasons" : [ "Tsunami flag set by USGS" ]
+  }, {
     "place" : "32 km ESE of Erciş, Turkey",
     "magnitude" : 5.3,
     "latitude" : 38.866,
@@ -9,6 +27,15 @@
     "timestampEpochMs" : 1797856837432,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.3 >= M4.5" ]
+  }, {
+    "place" : "Izu Islands, Japan region",
+    "magnitude" : 5.1,
+    "latitude" : 29.1149,
+    "longitude" : 141.4622,
+    "depthKm" : 54.115,
+    "timestampEpochMs" : 1797879331717,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.1 >= M4.5" ]
   }, {
     "place" : "8 km NE of La Cocha, Argentina",
     "magnitude" : 5.0,
@@ -37,14 +64,14 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
-    "place" : "150 km NW of Puerto Villamil, Ecuador",
-    "magnitude" : 4.8,
-    "latitude" : -0.0743,
-    "longitude" : -92.0008,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1797811579742,
+    "place" : "136 km S of Dampit, Indonesia",
+    "magnitude" : 4.6,
+    "latitude" : -9.4352,
+    "longitude" : 112.8761,
+    "depthKm" : 35.0,
+    "timestampEpochMs" : 1797872202307,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.8 >= M4.5" ]
+    "reasons" : [ "Magnitude M4.6 >= M4.5" ]
   }, {
     "place" : "15 km S of Ōarai, Japan",
     "magnitude" : 4.6,
@@ -73,23 +100,32 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
-    "place" : "6 km WSW of Hermosa Beach, CA",
-    "magnitude" : 1.96,
-    "latitude" : 33.84667,
-    "longitude" : -118.457,
-    "depthKm" : 14.5,
-    "timestampEpochMs" : 1797809670610,
+    "place" : "14 km NE of Thousand Palms, CA",
+    "magnitude" : 1.84,
+    "latitude" : 33.9075,
+    "longitude" : -116.282,
+    "depthKm" : 8.47,
+    "timestampEpochMs" : 1797885456780,
     "severity" : "LOW",
-    "reasons" : [ "Within 174.1 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 155.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "15 km N of Delta, B.C., MX",
-    "magnitude" : 1.94,
-    "latitude" : 32.48533,
-    "longitude" : -115.20317,
-    "depthKm" : 11.22,
-    "timestampEpochMs" : 1797792540150,
+    "place" : "3 km NNE of San Jacinto, CA",
+    "magnitude" : 1.76,
+    "latitude" : 33.80717,
+    "longitude" : -116.9525,
+    "depthKm" : 12.54,
+    "timestampEpochMs" : 1797885492480,
     "severity" : "LOW",
-    "reasons" : [ "Within 185.2 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 122.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "2 km SE of Santa Fe Springs, CA",
+    "magnitude" : 1.68,
+    "latitude" : 33.9375,
+    "longitude" : -118.07017,
+    "depthKm" : 15.73,
+    "timestampEpochMs" : 1797822066510,
+    "severity" : "LOW",
+    "reasons" : [ "Within 160.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "32 km SW of Dana Point, CA",
     "magnitude" : 1.66,
@@ -118,15 +154,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 74.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "1 km ESE of Santa Fe Springs, CA",
-    "magnitude" : 1.54,
-    "latitude" : 33.94217,
-    "longitude" : -118.07267,
-    "depthKm" : 15.22,
-    "timestampEpochMs" : 1797822066590,
-    "severity" : "LOW",
-    "reasons" : [ "Within 160.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "8 km NNW of Malibu, CA",
     "magnitude" : 1.49,
     "latitude" : 34.07483,
@@ -144,6 +171,24 @@
     "timestampEpochMs" : 1797865198560,
     "severity" : "LOW",
     "reasons" : [ "Within 86.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "9 km SSW of Anza, CA",
+    "magnitude" : 1.44,
+    "latitude" : 33.4855,
+    "longitude" : -116.72033,
+    "depthKm" : 27.24,
+    "timestampEpochMs" : 1797891784110,
+    "severity" : "LOW",
+    "reasons" : [ "Within 94.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "3 km SW of Anza, CA",
+    "magnitude" : 1.24,
+    "latitude" : 33.53717,
+    "longitude" : -116.704,
+    "depthKm" : 5.97,
+    "timestampEpochMs" : 1797884799710,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "4 km W of Lake Elsinore, CA",
     "magnitude" : 1.24,
@@ -163,15 +208,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 153.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "9 km W of Lakeland Village, CA",
-    "magnitude" : 1.1,
-    "latitude" : 33.65033,
-    "longitude" : -117.43916,
-    "depthKm" : 28.55,
-    "timestampEpochMs" : 1797874192630,
-    "severity" : "LOW",
-    "reasons" : [ "Within 107.1 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "6 km NW of San Jacinto, CA",
     "magnitude" : 1.1,
     "latitude" : 33.82417,
@@ -181,14 +217,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 124.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "8 km W of Big Bear Lake, CA",
+    "place" : "4 km E of Palomar Observatory, CA",
     "magnitude" : 1.06,
-    "latitude" : 34.24767,
-    "longitude" : -116.9935,
-    "depthKm" : 3.89,
-    "timestampEpochMs" : 1797804797160,
+    "latitude" : 33.35083,
+    "longitude" : -116.81967,
+    "depthKm" : 6.63,
+    "timestampEpochMs" : 1797883470800,
     "severity" : "LOW",
-    "reasons" : [ "Within 171.1 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 77.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "3 km SE of Wildomar, CA",
     "magnitude" : 1.05,
@@ -199,24 +235,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 96.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "8 km W of Big Bear Lake, CA",
-    "magnitude" : 0.94,
-    "latitude" : 34.248,
-    "longitude" : -116.9955,
-    "depthKm" : 3.9,
-    "timestampEpochMs" : 1797804774490,
-    "severity" : "LOW",
-    "reasons" : [ "Within 171.1 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "21 km ESE of Anza, CA",
-    "magnitude" : 0.82,
-    "latitude" : 33.50183,
-    "longitude" : -116.45233,
-    "depthKm" : 4.74,
-    "timestampEpochMs" : 1797791094700,
-    "severity" : "LOW",
-    "reasons" : [ "Within 109.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "6 km SSE of Banning, CA",
     "magnitude" : 0.78,
     "latitude" : 33.877,
@@ -225,6 +243,15 @@
     "timestampEpochMs" : 1797853935650,
     "severity" : "LOW",
     "reasons" : [ "Within 132.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "6 km ENE of Anza, CA",
+    "magnitude" : 0.72,
+    "latitude" : 33.56683,
+    "longitude" : -116.60733,
+    "depthKm" : 12.51,
+    "timestampEpochMs" : 1797874190440,
+    "severity" : "LOW",
+    "reasons" : [ "Within 107.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "10 km SW of Anza, CA",
     "magnitude" : 0.69,
