@@ -1,15 +1,6 @@
 {
-  "generatedAtUtc" : "2026-12-22T20:44:41Z",
+  "generatedAtUtc" : "2026-12-23T01:10:42Z",
   "alerts" : [ {
-    "place" : "54 km W of Atka, Alaska",
-    "magnitude" : 5.5,
-    "latitude" : 52.2169,
-    "longitude" : -174.9995,
-    "depthKm" : 118.503,
-    "timestampEpochMs" : 1797886024311,
-    "severity" : "CRITICAL",
-    "reasons" : [ "Magnitude M5.5 >= M4.5", "Tsunami flag set by USGS" ]
-  }, {
     "place" : "120 km S of Akureyri, Iceland",
     "magnitude" : 5.4,
     "latitude" : 64.6137,
@@ -63,6 +54,15 @@
     "timestampEpochMs" : 1797957155699,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.8 >= M4.5" ]
+  }, {
+    "place" : "152 km WSW of Santa Genoveva de Docordó, Colombia",
+    "magnitude" : 4.7,
+    "latitude" : 3.902,
+    "longitude" : -78.6952,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1797969301062,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
   }, {
     "place" : "56 km ESE of Neiafu, Tonga",
     "magnitude" : 4.7,
@@ -127,6 +127,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 177.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "5 km W of Hermosa Beach, CA",
+    "magnitude" : 1.93,
+    "latitude" : 33.85367,
+    "longitude" : -118.45533,
+    "depthKm" : 11.47,
+    "timestampEpochMs" : 1797985910780,
+    "severity" : "LOW",
+    "reasons" : [ "Within 174.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "16 km E of Ocotillo, CA",
     "magnitude" : 1.87,
     "latitude" : 32.7575,
@@ -135,6 +144,15 @@
     "timestampEpochMs" : 1797954168310,
     "severity" : "LOW",
     "reasons" : [ "Within 125.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "7 km NE of Nuevo, CA",
+    "magnitude" : 1.65,
+    "latitude" : 33.84617,
+    "longitude" : -117.093,
+    "depthKm" : 10.81,
+    "timestampEpochMs" : 1797976023040,
+    "severity" : "LOW",
+    "reasons" : [ "Within 125.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "15 km NW of Aguanga, CA",
     "magnitude" : 1.65,
@@ -199,15 +217,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 74.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "5 km SSW of Calimesa, CA",
-    "magnitude" : 1.05,
-    "latitude" : 33.94367,
-    "longitude" : -117.066,
-    "depthKm" : 16.12,
-    "timestampEpochMs" : 1797901306550,
-    "severity" : "LOW",
-    "reasons" : [ "Within 136.8 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "10 km NNE of Julian, CA",
     "magnitude" : 0.99,
     "latitude" : 33.15883,
@@ -234,14 +243,5 @@
     "timestampEpochMs" : 1797954322100,
     "severity" : "LOW",
     "reasons" : [ "Within 124.8 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "7 km ESE of Valle Vista, CA",
-    "magnitude" : 0.53,
-    "latitude" : 33.7185,
-    "longitude" : -116.8315,
-    "depthKm" : 15.27,
-    "timestampEpochMs" : 1797891784760,
-    "severity" : "LOW",
-    "reasons" : [ "Within 115.6 km of target (32.7157, -117.1611) <= 250 km" ]
   } ]
 }
