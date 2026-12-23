@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc" : "2026-12-23T01:10:42Z",
+  "generatedAtUtc" : "2026-12-23T07:44:12Z",
   "alerts" : [ {
     "place" : "120 km S of Akureyri, Iceland",
     "magnitude" : 5.4,
@@ -28,21 +28,12 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.0 >= M4.5" ]
   }, {
-    "place" : "41 km WSW of Carahue, Chile",
+    "place" : "south of the Fiji Islands",
     "magnitude" : 4.9,
-    "latitude" : -38.9123,
-    "longitude" : -73.5616,
-    "depthKm" : 34.867,
-    "timestampEpochMs" : 1797918170246,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.9 >= M4.5" ]
-  }, {
-    "place" : "176 km SE of Vilyuchinsk, Russia",
-    "magnitude" : 4.9,
-    "latitude" : 51.8132,
-    "longitude" : 160.2466,
-    "depthKm" : 23.278,
-    "timestampEpochMs" : 1797902179029,
+    "latitude" : -23.7772,
+    "longitude" : 179.9064,
+    "depthKm" : 521.751,
+    "timestampEpochMs" : 1798009852179,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
@@ -55,21 +46,30 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
+    "place" : "7 km SE of El Cacao, Panama",
+    "magnitude" : 4.7,
+    "latitude" : 7.406,
+    "longitude" : -80.3572,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1797986713918,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
+  }, {
+    "place" : "62 km NW of Abra Pampa, Argentina",
+    "magnitude" : 4.7,
+    "latitude" : -22.3661,
+    "longitude" : -66.1691,
+    "depthKm" : 266.679,
+    "timestampEpochMs" : 1797984305160,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
+  }, {
     "place" : "152 km WSW of Santa Genoveva de Docordó, Colombia",
     "magnitude" : 4.7,
     "latitude" : 3.902,
     "longitude" : -78.6952,
     "depthKm" : 10.0,
     "timestampEpochMs" : 1797969301062,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
-  }, {
-    "place" : "56 km ESE of Neiafu, Tonga",
-    "magnitude" : 4.7,
-    "latitude" : -18.7536,
-    "longitude" : -173.463,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1797911210062,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.7 >= M4.5" ]
   }, {
@@ -97,15 +97,6 @@
     "longitude" : 165.4691,
     "depthKm" : 10.0,
     "timestampEpochMs" : 1797939198465,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.5 >= M4.5" ]
-  }, {
-    "place" : "53 km WSW of Carahue, Chile",
-    "magnitude" : 4.5,
-    "latitude" : -38.8972,
-    "longitude" : -73.7341,
-    "depthKm" : 32.091,
-    "timestampEpochMs" : 1797906041181,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
@@ -144,6 +135,24 @@
     "timestampEpochMs" : 1797954168310,
     "severity" : "LOW",
     "reasons" : [ "Within 125.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "7 km WSW of Manhattan Beach, CA",
+    "magnitude" : 1.72,
+    "latitude" : 33.85183,
+    "longitude" : -118.47817,
+    "depthKm" : 8.06,
+    "timestampEpochMs" : 1798008093820,
+    "severity" : "LOW",
+    "reasons" : [ "Within 175.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "5 km NNW of Running Springs, CA",
+    "magnitude" : 1.72,
+    "latitude" : 34.24517,
+    "longitude" : -117.13133,
+    "depthKm" : 1.17,
+    "timestampEpochMs" : 1797997981960,
+    "severity" : "LOW",
+    "reasons" : [ "Within 170.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "7 km NE of Nuevo, CA",
     "magnitude" : 1.65,
@@ -190,15 +199,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 154.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "5 km SE of Loma Linda, CA",
-    "magnitude" : 1.24,
-    "latitude" : 34.01417,
-    "longitude" : -117.22117,
-    "depthKm" : 15.12,
-    "timestampEpochMs" : 1797923182410,
-    "severity" : "LOW",
-    "reasons" : [ "Within 144.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "16 km E of Ocotillo, CA",
     "magnitude" : 1.23,
     "latitude" : 32.75967,
@@ -226,14 +226,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 74.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "21 km SSW of La Quinta, CA",
-    "magnitude" : 0.81,
-    "latitude" : 33.48833,
-    "longitude" : -116.393,
-    "depthKm" : 10.73,
-    "timestampEpochMs" : 1797920574340,
+    "place" : "9 km N of Anza, CA",
+    "magnitude" : 0.7,
+    "latitude" : 33.6375,
+    "longitude" : -116.66117,
+    "depthKm" : 13.65,
+    "timestampEpochMs" : 1798006532310,
     "severity" : "LOW",
-    "reasons" : [ "Within 111.8 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 112.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "16 km E of Ocotillo, CA",
     "magnitude" : 0.7,
