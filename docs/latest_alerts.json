@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc" : "2026-12-23T21:10:17Z",
+  "generatedAtUtc" : "2026-12-24T01:44:54Z",
   "alerts" : [ {
     "place" : "South Sandwich Islands region",
     "magnitude" : 5.3,
@@ -18,6 +18,15 @@
     "timestampEpochMs" : 1798056735246,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.1 >= M4.5" ]
+  }, {
+    "place" : "27 km NNW of Port-Olry, Vanuatu",
+    "magnitude" : 5.0,
+    "latitude" : -14.8093,
+    "longitude" : 166.9776,
+    "depthKm" : 86.662,
+    "timestampEpochMs" : 1798064451743,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.0 >= M4.5" ]
   }, {
     "place" : "Southwest Indian Ridge",
     "magnitude" : 5.0,
@@ -55,23 +64,14 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
-    "place" : "7 km SE of El Cacao, Panama",
-    "magnitude" : 4.7,
-    "latitude" : 7.406,
-    "longitude" : -80.3572,
+    "place" : "Kermadec Islands, New Zealand",
+    "magnitude" : 4.8,
+    "latitude" : -30.1154,
+    "longitude" : -178.4209,
     "depthKm" : 10.0,
-    "timestampEpochMs" : 1797986713918,
+    "timestampEpochMs" : 1798063123146,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
-  }, {
-    "place" : "62 km NW of Abra Pampa, Argentina",
-    "magnitude" : 4.7,
-    "latitude" : -22.3661,
-    "longitude" : -66.1691,
-    "depthKm" : 266.679,
-    "timestampEpochMs" : 1797984305160,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
+    "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
     "place" : "99 km E of La Tirana, Chile",
     "magnitude" : 4.6,
@@ -100,23 +100,23 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
-    "place" : "1 km SSW of Brawley, CA",
-    "magnitude" : 2.6,
-    "latitude" : 32.97267,
-    "longitude" : -115.53483,
-    "depthKm" : 11.27,
-    "timestampEpochMs" : 1798057387870,
+    "place" : "1 km SW of Brawley, CA",
+    "magnitude" : 2.7,
+    "latitude" : 32.97383,
+    "longitude" : -115.538,
+    "depthKm" : 12.68,
+    "timestampEpochMs" : 1798057387740,
     "severity" : "LOW",
-    "reasons" : [ "Within 154.6 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 154.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "1 km WSW of Brawley, CA",
-    "magnitude" : 2.45,
-    "latitude" : 32.977,
-    "longitude" : -115.53567,
-    "depthKm" : 12.19,
-    "timestampEpochMs" : 1798049855300,
+    "magnitude" : 2.48,
+    "latitude" : 32.97533,
+    "longitude" : -115.5395,
+    "depthKm" : 12.17,
+    "timestampEpochMs" : 1798049855210,
     "severity" : "LOW",
-    "reasons" : [ "Within 154.6 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 154.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "7 km WSW of Hermosa Beach, CA",
     "magnitude" : 2.35,
@@ -127,14 +127,32 @@
     "severity" : "LOW",
     "reasons" : [ "Within 175.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "4 km WSW of Hermosa Beach, CA",
-    "magnitude" : 1.88,
-    "latitude" : 33.85217,
-    "longitude" : -118.44617,
-    "depthKm" : 11.84,
-    "timestampEpochMs" : 1797985910760,
+    "place" : "11 km NE of Delta, B.C., MX",
+    "magnitude" : 2.2,
+    "latitude" : 32.42367,
+    "longitude" : -115.10717,
+    "depthKm" : 10.76,
+    "timestampEpochMs" : 1798069466290,
     "severity" : "LOW",
-    "reasons" : [ "Within 173.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 195.2 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "14 km NNE of Delta, B.C., MX",
+    "magnitude" : 2.17,
+    "latitude" : 32.46067,
+    "longitude" : -115.11267,
+    "depthKm" : 12.04,
+    "timestampEpochMs" : 1798069006250,
+    "severity" : "LOW",
+    "reasons" : [ "Within 194.0 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "14 km NNE of Delta, B.C., MX",
+    "magnitude" : 1.98,
+    "latitude" : 32.46533,
+    "longitude" : -115.12283,
+    "depthKm" : 14.2,
+    "timestampEpochMs" : 1798070392430,
+    "severity" : "LOW",
+    "reasons" : [ "Within 193.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "9 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.81,
@@ -172,14 +190,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 174.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "7 km NE of Nuevo, CA",
-    "magnitude" : 1.65,
-    "latitude" : 33.84617,
-    "longitude" : -117.093,
-    "depthKm" : 10.81,
-    "timestampEpochMs" : 1797976023040,
+    "place" : "9 km WSW of Manhattan Beach, CA",
+    "magnitude" : 1.63,
+    "latitude" : 33.8655,
+    "longitude" : -118.5065,
+    "depthKm" : 9.65,
+    "timestampEpochMs" : 1798065571100,
     "severity" : "LOW",
-    "reasons" : [ "Within 125.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 178.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "9 km N of Rancho Cucamonga, CA",
     "magnitude" : 1.6,
@@ -189,6 +207,15 @@
     "timestampEpochMs" : 1798029325910,
     "severity" : "LOW",
     "reasons" : [ "Within 169.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "8 km N of Rancho Cucamonga, CA",
+    "magnitude" : 1.57,
+    "latitude" : 34.19083,
+    "longitude" : -117.592,
+    "depthKm" : 3.38,
+    "timestampEpochMs" : 1798069946310,
+    "severity" : "LOW",
+    "reasons" : [ "Within 168.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "14 km E of Ocotillo, CA",
     "magnitude" : 1.51,
@@ -207,6 +234,15 @@
     "timestampEpochMs" : 1798051583330,
     "severity" : "LOW",
     "reasons" : [ "Within 154.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "8 km N of Rancho Cucamonga, CA",
+    "magnitude" : 1.31,
+    "latitude" : 34.19,
+    "longitude" : -117.59533,
+    "depthKm" : 2.85,
+    "timestampEpochMs" : 1798062236520,
+    "severity" : "LOW",
+    "reasons" : [ "Within 168.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "26 km WNW of Ludlow, CA",
     "magnitude" : 1.29,
@@ -235,6 +271,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 145.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "8 km N of Rancho Cucamonga, CA",
+    "magnitude" : 0.96,
+    "latitude" : 34.19517,
+    "longitude" : -117.59183,
+    "depthKm" : 5.29,
+    "timestampEpochMs" : 1798062258260,
+    "severity" : "LOW",
+    "reasons" : [ "Within 169.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "5 km SW of Anza, CA",
     "magnitude" : 0.95,
     "latitude" : 33.53083,
@@ -243,6 +288,15 @@
     "timestampEpochMs" : 1798039789120,
     "severity" : "LOW",
     "reasons" : [ "Within 99.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "8 km SSE of Redlands, CA",
+    "magnitude" : 0.92,
+    "latitude" : 33.98733,
+    "longitude" : -117.1555,
+    "depthKm" : 10.85,
+    "timestampEpochMs" : 1798072135180,
+    "severity" : "LOW",
+    "reasons" : [ "Within 141.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "4 km E of Moreno Valley, CA",
     "magnitude" : 0.91,
@@ -289,22 +343,22 @@
     "severity" : "LOW",
     "reasons" : [ "Within 112.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "3 km SSW of Idyllwild, CA",
-    "magnitude" : 0.6,
-    "latitude" : 33.72017,
-    "longitude" : -116.73233,
-    "depthKm" : 16.87,
-    "timestampEpochMs" : 1798036547400,
-    "severity" : "LOW",
-    "reasons" : [ "Within 118.6 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "19 km ESE of Anza, CA",
-    "magnitude" : 0.54,
-    "latitude" : 33.47517,
-    "longitude" : -116.48683,
-    "depthKm" : 13.75,
-    "timestampEpochMs" : 1798030379980,
+    "magnitude" : 0.59,
+    "latitude" : 33.47567,
+    "longitude" : -116.48733,
+    "depthKm" : 13.94,
+    "timestampEpochMs" : 1798030379970,
     "severity" : "LOW",
-    "reasons" : [ "Within 105.2 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 105.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km SSW of Idyllwild, CA",
+    "magnitude" : 0.46,
+    "latitude" : 33.70783,
+    "longitude" : -116.73383,
+    "depthKm" : 18.04,
+    "timestampEpochMs" : 1798036547290,
+    "severity" : "LOW",
+    "reasons" : [ "Within 117.3 km of target (32.7157, -117.1611) <= 250 km" ]
   } ]
 }
