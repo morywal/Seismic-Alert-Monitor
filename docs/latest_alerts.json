@@ -1,6 +1,15 @@
 {
-  "generatedAtUtc" : "2026-12-24T01:44:54Z",
+  "generatedAtUtc" : "2026-12-24T08:34:22Z",
   "alerts" : [ {
+    "place" : "Pacific-Antarctic Ridge",
+    "magnitude" : 5.4,
+    "latitude" : -56.6385,
+    "longitude" : -141.7883,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1798091715373,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.4 >= M4.5" ]
+  }, {
     "place" : "South Sandwich Islands region",
     "magnitude" : 5.3,
     "latitude" : -57.7781,
@@ -9,6 +18,15 @@
     "timestampEpochMs" : 1798042915041,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.3 >= M4.5" ]
+  }, {
+    "place" : "88 km SE of Shinmachi, Japan",
+    "magnitude" : 5.1,
+    "latitude" : 34.6553,
+    "longitude" : 141.0788,
+    "depthKm" : 42.351,
+    "timestampEpochMs" : 1798085189632,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.1 >= M4.5" ]
   }, {
     "place" : "124 km S of Kokopo, Papua New Guinea",
     "magnitude" : 5.1,
@@ -19,12 +37,12 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.1 >= M4.5" ]
   }, {
-    "place" : "27 km NNW of Port-Olry, Vanuatu",
+    "place" : "31 km N of Port-Olry, Vanuatu",
     "magnitude" : 5.0,
-    "latitude" : -14.8093,
-    "longitude" : 166.9776,
-    "depthKm" : 86.662,
-    "timestampEpochMs" : 1798064451743,
+    "latitude" : -14.7592,
+    "longitude" : 167.0599,
+    "depthKm" : 76.413,
+    "timestampEpochMs" : 1798064450416,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.0 >= M4.5" ]
   }, {
@@ -55,14 +73,14 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
-    "place" : "south of the Fiji Islands",
-    "magnitude" : 4.9,
-    "latitude" : -23.7772,
-    "longitude" : 179.9064,
-    "depthKm" : 521.751,
-    "timestampEpochMs" : 1798009852179,
+    "place" : "15 km NNE of Netrakona, Bangladesh",
+    "magnitude" : 4.8,
+    "latitude" : 25.0111,
+    "longitude" : 90.7791,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1798089795754,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.9 >= M4.5" ]
+    "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
     "place" : "Kermadec Islands, New Zealand",
     "magnitude" : 4.8,
@@ -73,6 +91,24 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
+    "place" : "13 km SSW of Santiago Tepextla, Mexico",
+    "magnitude" : 4.7,
+    "latitude" : 16.228,
+    "longitude" : -98.5026,
+    "depthKm" : 10.0,
+    "timestampEpochMs" : 1798095837071,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
+  }, {
+    "place" : "254 km SSE of Amahai, Indonesia",
+    "magnitude" : 4.6,
+    "latitude" : -5.4834,
+    "longitude" : 129.7653,
+    "depthKm" : 187.454,
+    "timestampEpochMs" : 1798077851887,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.6 >= M4.5" ]
+  }, {
     "place" : "99 km E of La Tirana, Chile",
     "magnitude" : 4.6,
     "latitude" : -20.3034,
@@ -81,6 +117,24 @@
     "timestampEpochMs" : 1798017072351,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.6 >= M4.5" ]
+  }, {
+    "place" : "83 km ENE of Puerto Ocopa, Peru",
+    "magnitude" : 4.5,
+    "latitude" : -10.7401,
+    "longitude" : -73.6635,
+    "depthKm" : 121.268,
+    "timestampEpochMs" : 1798098046161,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.5 >= M4.5" ]
+  }, {
+    "place" : "9 km WNW of Ōzu, Japan",
+    "magnitude" : 4.5,
+    "latitude" : 33.5463,
+    "longitude" : 132.461,
+    "depthKm" : 48.282,
+    "timestampEpochMs" : 1798077345185,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
     "place" : "south of the Fiji Islands",
     "magnitude" : 4.5,
@@ -163,15 +217,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 177.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "5 km NNW of Running Springs, CA",
-    "magnitude" : 1.77,
-    "latitude" : 34.244,
-    "longitude" : -117.13267,
-    "depthKm" : 2.56,
-    "timestampEpochMs" : 1797997982070,
-    "severity" : "LOW",
-    "reasons" : [ "Within 170.0 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "8 km WSW of Hermosa Beach, CA",
     "magnitude" : 1.72,
     "latitude" : 33.84617,
@@ -180,15 +225,6 @@
     "timestampEpochMs" : 1798026265220,
     "severity" : "LOW",
     "reasons" : [ "Within 175.7 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "8 km WSW of Hermosa Beach, CA",
-    "magnitude" : 1.66,
-    "latitude" : 33.83583,
-    "longitude" : -118.4765,
-    "depthKm" : 14.09,
-    "timestampEpochMs" : 1798008093280,
-    "severity" : "LOW",
-    "reasons" : [ "Within 174.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "9 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.63,
@@ -216,6 +252,15 @@
     "timestampEpochMs" : 1798069946310,
     "severity" : "LOW",
     "reasons" : [ "Within 168.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km W of Manhattan Beach, CA",
+    "magnitude" : 1.53,
+    "latitude" : 33.883,
+    "longitude" : -118.45383,
+    "depthKm" : 11.39,
+    "timestampEpochMs" : 1798094480730,
+    "severity" : "LOW",
+    "reasons" : [ "Within 176.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "14 km E of Ocotillo, CA",
     "magnitude" : 1.51,
@@ -270,6 +315,15 @@
     "timestampEpochMs" : 1798047162840,
     "severity" : "LOW",
     "reasons" : [ "Within 145.2 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "3 km ESE of Lytle Creek, CA",
+    "magnitude" : 1.01,
+    "latitude" : 34.2465,
+    "longitude" : -117.47017,
+    "depthKm" : 9.7,
+    "timestampEpochMs" : 1798087167110,
+    "severity" : "LOW",
+    "reasons" : [ "Within 172.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "8 km N of Rancho Cucamonga, CA",
     "magnitude" : 0.96,
@@ -334,14 +388,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 132.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "9 km N of Anza, CA",
-    "magnitude" : 0.7,
-    "latitude" : 33.6375,
-    "longitude" : -116.66117,
-    "depthKm" : 13.65,
-    "timestampEpochMs" : 1798006532310,
+    "place" : "4 km SW of Anza, CA",
+    "magnitude" : 0.67,
+    "latitude" : 33.53433,
+    "longitude" : -116.70883,
+    "depthKm" : 5.38,
+    "timestampEpochMs" : 1798083583340,
     "severity" : "LOW",
-    "reasons" : [ "Within 112.6 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 100.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "19 km ESE of Anza, CA",
     "magnitude" : 0.59,
@@ -351,6 +405,33 @@
     "timestampEpochMs" : 1798030379970,
     "severity" : "LOW",
     "reasons" : [ "Within 105.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "3 km SE of Lake Henshaw, CA",
+    "magnitude" : 0.57,
+    "latitude" : 33.217,
+    "longitude" : -116.74183,
+    "depthKm" : 8.26,
+    "timestampEpochMs" : 1798099119890,
+    "severity" : "LOW",
+    "reasons" : [ "Within 68.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "3 km WSW of Anza, CA",
+    "magnitude" : 0.47,
+    "latitude" : 33.541,
+    "longitude" : -116.70117,
+    "depthKm" : 5.67,
+    "timestampEpochMs" : 1798083863730,
+    "severity" : "LOW",
+    "reasons" : [ "Within 101.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km NNW of Aguanga, CA",
+    "magnitude" : 0.46,
+    "latitude" : 33.47733,
+    "longitude" : -116.87967,
+    "depthKm" : 12.68,
+    "timestampEpochMs" : 1798100314110,
+    "severity" : "LOW",
+    "reasons" : [ "Within 88.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "4 km SSW of Idyllwild, CA",
     "magnitude" : 0.46,
