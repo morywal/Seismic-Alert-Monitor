@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc" : "2026-12-25T21:28:54Z",
+  "generatedAtUtc" : "2026-12-26T01:39:20Z",
   "alerts" : [ {
     "place" : "35 km E of Yakutat, Alaska",
     "magnitude" : 4.1,
@@ -9,6 +9,15 @@
     "timestampEpochMs" : 1798213654000,
     "severity" : "CRITICAL",
     "reasons" : [ "Tsunami flag set by USGS" ]
+  }, {
+    "place" : "199 km N of Palu, Indonesia",
+    "magnitude" : 5.5,
+    "latitude" : 0.8933,
+    "longitude" : 119.93,
+    "depthKm" : 35.0,
+    "timestampEpochMs" : 1798235543612,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M5.5 >= M4.5" ]
   }, {
     "place" : "173 km ESE of Gizo, Solomon Islands",
     "magnitude" : 5.1,
@@ -46,15 +55,6 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
-    "place" : "2 km S of Yamato, Japan",
-    "magnitude" : 4.8,
-    "latitude" : 35.4465,
-    "longitude" : 139.4503,
-    "depthKm" : 106.938,
-    "timestampEpochMs" : 1798153223005,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.8 >= M4.5" ]
-  }, {
     "place" : "74 km E of Kyzyl-Eshme, Kyrgyzstan",
     "magnitude" : 4.5,
     "latitude" : 39.5516,
@@ -81,6 +81,24 @@
     "timestampEpochMs" : 1798196614930,
     "severity" : "LOW",
     "reasons" : [ "Within 155.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "13 km WNW of Calipatria, CA",
+    "magnitude" : 2.26,
+    "latitude" : 33.16483,
+    "longitude" : -115.64733,
+    "depthKm" : 4.35,
+    "timestampEpochMs" : 1798241794180,
+    "severity" : "LOW",
+    "reasons" : [ "Within 149.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "13 km WNW of Calipatria, CA",
+    "magnitude" : 2.02,
+    "latitude" : 33.16867,
+    "longitude" : -115.648,
+    "depthKm" : 2.41,
+    "timestampEpochMs" : 1798245436460,
+    "severity" : "LOW",
+    "reasons" : [ "Within 149.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "8 km SW of Pinon Hills, CA",
     "magnitude" : 2.02,
@@ -109,6 +127,42 @@
     "severity" : "LOW",
     "reasons" : [ "Within 176.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "5 km ESE of Yucca Valley, CA",
+    "magnitude" : 1.81,
+    "latitude" : 34.10267,
+    "longitude" : -116.37417,
+    "depthKm" : 3.16,
+    "timestampEpochMs" : 1798241492930,
+    "severity" : "LOW",
+    "reasons" : [ "Within 170.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "9 km WSW of Manhattan Beach, CA",
+    "magnitude" : 1.78,
+    "latitude" : 33.868,
+    "longitude" : -118.50683,
+    "depthKm" : 10.77,
+    "timestampEpochMs" : 1798235980050,
+    "severity" : "LOW",
+    "reasons" : [ "Within 179.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "13 km WNW of Calipatria, CA",
+    "magnitude" : 1.69,
+    "latitude" : 33.16667,
+    "longitude" : -115.64217,
+    "depthKm" : 4.5,
+    "timestampEpochMs" : 1798241522730,
+    "severity" : "LOW",
+    "reasons" : [ "Within 150.4 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "13 km WNW of Calipatria, CA",
+    "magnitude" : 1.67,
+    "latitude" : 33.16833,
+    "longitude" : -115.64,
+    "depthKm" : 5.21,
+    "timestampEpochMs" : 1798241474970,
+    "severity" : "LOW",
+    "reasons" : [ "Within 150.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "7 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.61,
     "latitude" : 33.857,
@@ -136,6 +190,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 178.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "16 km NW of Morongo Valley, CA",
+    "magnitude" : 1.37,
+    "latitude" : 34.15983,
+    "longitude" : -116.68883,
+    "depthKm" : 4.16,
+    "timestampEpochMs" : 1798237952610,
+    "severity" : "LOW",
+    "reasons" : [ "Within 166.5 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "8 km SW of Pinon Hills, CA",
     "magnitude" : 1.35,
     "latitude" : 34.391,
@@ -144,15 +207,6 @@
     "timestampEpochMs" : 1798187043620,
     "severity" : "LOW",
     "reasons" : [ "Within 193.4 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "7 km E of Cabazon, CA",
-    "magnitude" : 1.33,
-    "latitude" : 33.91367,
-    "longitude" : -116.71117,
-    "depthKm" : 13.45,
-    "timestampEpochMs" : 1798152782240,
-    "severity" : "LOW",
-    "reasons" : [ "Within 139.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "3 km ENE of Vincent, CA",
     "magnitude" : 1.3,
@@ -244,6 +298,33 @@
     "severity" : "LOW",
     "reasons" : [ "Within 193.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "13 km WNW of Calipatria, CA",
+    "magnitude" : 1.04,
+    "latitude" : 33.167,
+    "longitude" : -115.6425,
+    "depthKm" : 5.24,
+    "timestampEpochMs" : 1798241446930,
+    "severity" : "LOW",
+    "reasons" : [ "Within 150.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km NNE of Aguanga, CA",
+    "magnitude" : 1.03,
+    "latitude" : 33.478,
+    "longitude" : -116.84967,
+    "depthKm" : 11.09,
+    "timestampEpochMs" : 1798245587980,
+    "severity" : "LOW",
+    "reasons" : [ "Within 89.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "8 km E of Valle Vista, CA",
+    "magnitude" : 0.93,
+    "latitude" : 33.75233,
+    "longitude" : -116.806,
+    "depthKm" : 23.41,
+    "timestampEpochMs" : 1798234876910,
+    "severity" : "LOW",
+    "reasons" : [ "Within 119.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "8 km SW of Pinon Hills, CA",
     "magnitude" : 0.89,
     "latitude" : 34.38883,
@@ -252,6 +333,15 @@
     "timestampEpochMs" : 1798187997550,
     "severity" : "LOW",
     "reasons" : [ "Within 192.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km S of Idyllwild, CA",
+    "magnitude" : 0.86,
+    "latitude" : 33.70083,
+    "longitude" : -116.72433,
+    "depthKm" : 17.11,
+    "timestampEpochMs" : 1798246710290,
+    "severity" : "LOW",
+    "reasons" : [ "Within 116.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "12 km ENE of Ocotillo Wells, CA",
     "magnitude" : 0.82,
@@ -270,15 +360,6 @@
     "timestampEpochMs" : 1798200237100,
     "severity" : "LOW",
     "reasons" : [ "Within 129.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "8 km SW of Pinon Hills, CA",
-    "magnitude" : 0.78,
-    "latitude" : 34.3875,
-    "longitude" : -117.71733,
-    "depthKm" : 8.4,
-    "timestampEpochMs" : 1798154586420,
-    "severity" : "LOW",
-    "reasons" : [ "Within 192.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "3 km ENE of Colton, CA",
     "magnitude" : 0.73,
@@ -307,15 +388,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 145.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "4 km ESE of Ontario, CA",
-    "magnitude" : 0.7,
-    "latitude" : 34.03633,
-    "longitude" : -117.59483,
-    "depthKm" : 4.81,
-    "timestampEpochMs" : 1798155230180,
-    "severity" : "LOW",
-    "reasons" : [ "Within 152.3 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "15 km ENE of Borrego Springs, CA",
     "magnitude" : 0.64,
     "latitude" : 33.301,
@@ -333,15 +405,6 @@
     "timestampEpochMs" : 1798187027130,
     "severity" : "LOW",
     "reasons" : [ "Within 112.3 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "4 km SW of Anza, CA",
-    "magnitude" : 0.59,
-    "latitude" : 33.53683,
-    "longitude" : -116.7045,
-    "depthKm" : 5.54,
-    "timestampEpochMs" : 1798155149550,
-    "severity" : "LOW",
-    "reasons" : [ "Within 100.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "23 km ESE of Anza, CA",
     "magnitude" : 0.53,
@@ -370,14 +433,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 113.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "3 km SW of Anza, CA",
+    "place" : "6 km S of Cabazon, CA",
     "magnitude" : 0.49,
-    "latitude" : 33.53867,
-    "longitude" : -116.70283,
-    "depthKm" : 4.97,
-    "timestampEpochMs" : 1798161697960,
+    "latitude" : 33.86117,
+    "longitude" : -116.78083,
+    "depthKm" : 13.55,
+    "timestampEpochMs" : 1798243019310,
     "severity" : "LOW",
-    "reasons" : [ "Within 101.0 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 132.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "15 km N of Warner Springs, CA",
     "magnitude" : 0.31,
