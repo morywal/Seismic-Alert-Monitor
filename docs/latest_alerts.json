@@ -1,15 +1,6 @@
 {
-  "generatedAtUtc" : "2026-12-27T16:54:40Z",
+  "generatedAtUtc" : "2026-12-27T21:19:44Z",
   "alerts" : [ {
-    "place" : "190 km SSE of Baubau, Indonesia",
-    "magnitude" : 5.5,
-    "latitude" : -6.9537,
-    "longitude" : 123.4662,
-    "depthKm" : 639.433,
-    "timestampEpochMs" : 1798319317510,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M5.5 >= M4.5" ]
-  }, {
     "place" : "124 km WNW of Ambon, Indonesia",
     "magnitude" : 5.4,
     "latitude" : -3.1129,
@@ -63,6 +54,15 @@
     "timestampEpochMs" : 1798374543508,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.9 >= M4.5" ]
+  }, {
+    "place" : "Banda Sea",
+    "magnitude" : 4.7,
+    "latitude" : -6.5956,
+    "longitude" : 129.8352,
+    "depthKm" : 177.272,
+    "timestampEpochMs" : 1798403578193,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
   }, {
     "place" : "Reykjanes Ridge",
     "magnitude" : 4.7,
@@ -127,15 +127,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 176.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "20 km WSW of Delta, B.C., MX",
-    "magnitude" : 1.72,
-    "latitude" : 32.29417,
-    "longitude" : -115.39283,
-    "depthKm" : 0.68,
-    "timestampEpochMs" : 1798305861710,
-    "severity" : "LOW",
-    "reasons" : [ "Within 172.3 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "5 km WSW of Manhattan Beach, CA",
     "magnitude" : 1.71,
     "latitude" : 33.8715,
@@ -181,14 +172,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 86.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "7 km NE of Desert Hot Springs, CA",
+    "place" : "27 km N of Yucca Valley, CA",
     "magnitude" : 1.33,
-    "latitude" : 34.00317,
-    "longitude" : -116.45067,
-    "depthKm" : 6.25,
-    "timestampEpochMs" : 1798312091970,
+    "latitude" : 34.35767,
+    "longitude" : -116.46267,
+    "depthKm" : 2.55,
+    "timestampEpochMs" : 1798391295990,
     "severity" : "LOW",
-    "reasons" : [ "Within 157.6 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 193.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "2 km WSW of Universal City, CA",
     "magnitude" : 1.29,
@@ -270,6 +261,15 @@
     "timestampEpochMs" : 1798328255450,
     "severity" : "LOW",
     "reasons" : [ "Within 151.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "11 km ESE of Julian, CA",
+    "magnitude" : 0.99,
+    "latitude" : 33.05117,
+    "longitude" : -116.49233,
+    "depthKm" : 12.84,
+    "timestampEpochMs" : 1798394534580,
+    "severity" : "LOW",
+    "reasons" : [ "Within 72.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "16 km ENE of Borrego Springs, CA",
     "magnitude" : 0.95,
@@ -370,6 +370,24 @@
     "severity" : "LOW",
     "reasons" : [ "Within 72.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "3 km SE of Wildomar, CA",
+    "magnitude" : 0.6,
+    "latitude" : 33.578,
+    "longitude" : -117.25217,
+    "depthKm" : 3.89,
+    "timestampEpochMs" : 1798401262710,
+    "severity" : "LOW",
+    "reasons" : [ "Within 96.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km SW of Anza, CA",
+    "magnitude" : 0.6,
+    "latitude" : 33.53683,
+    "longitude" : -116.70583,
+    "depthKm" : 6.35,
+    "timestampEpochMs" : 1798394045860,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "10 km NNE of Julian, CA",
     "magnitude" : 0.6,
     "latitude" : 33.15983,
@@ -406,15 +424,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 112.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "11 km NE of Aguanga, CA",
-    "magnitude" : 0.36,
-    "latitude" : 33.50533,
-    "longitude" : -116.77533,
-    "depthKm" : 6.45,
-    "timestampEpochMs" : 1798314563370,
-    "severity" : "LOW",
-    "reasons" : [ "Within 94.9 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "3 km WSW of Anza, CA",
     "magnitude" : 0.3,
     "latitude" : 33.53867,
@@ -432,6 +441,15 @@
     "timestampEpochMs" : 1798368245050,
     "severity" : "LOW",
     "reasons" : [ "Within 100.6 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "3 km SW of Anza, CA",
+    "magnitude" : 0.27,
+    "latitude" : 33.5365,
+    "longitude" : -116.698,
+    "depthKm" : 2.72,
+    "timestampEpochMs" : 1798395702570,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "12 km SSE of Anza, CA",
     "magnitude" : 0.27,
