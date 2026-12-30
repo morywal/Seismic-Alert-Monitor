@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc" : "2026-12-29T20:20:48Z",
+  "generatedAtUtc" : "2026-12-30T01:29:23Z",
   "alerts" : [ {
     "place" : "48 km E of ‘Ohonua, Tonga",
     "magnitude" : 5.3,
@@ -28,14 +28,14 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.0 >= M4.5" ]
   }, {
-    "place" : "Southwest Indian Ridge",
-    "magnitude" : 4.7,
-    "latitude" : -31.2929,
-    "longitude" : 58.3322,
+    "place" : "South Sandwich Islands region",
+    "magnitude" : 4.9,
+    "latitude" : -60.7182,
+    "longitude" : -25.9346,
     "depthKm" : 10.0,
-    "timestampEpochMs" : 1798506494392,
+    "timestampEpochMs" : 1798585964433,
     "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.7 >= M4.5" ]
+    "reasons" : [ "Magnitude M4.9 >= M4.5" ]
   }, {
     "place" : "167 km SSW of Severo-Kuril’sk, Russia",
     "magnitude" : 4.6,
@@ -91,6 +91,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 162.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "27 km ENE of Pine Valley, CA",
+    "magnitude" : 2.17,
+    "latitude" : 32.8875,
+    "longitude" : -116.256,
+    "depthKm" : 9.84,
+    "timestampEpochMs" : 1798588526290,
+    "severity" : "LOW",
+    "reasons" : [ "Within 86.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "10 km WSW of Manhattan Beach, CA",
     "magnitude" : 2.13,
     "latitude" : 33.84217,
@@ -118,23 +127,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 141.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "6 km SW of Holtville, CA",
-    "magnitude" : 1.77,
-    "latitude" : 32.77167,
-    "longitude" : -115.43083,
-    "depthKm" : 17.52,
-    "timestampEpochMs" : 1798489840650,
+    "place" : "12 km WSW of Manhattan Beach, CA",
+    "magnitude" : 1.73,
+    "latitude" : 33.85417,
+    "longitude" : -118.54017,
+    "depthKm" : 10.52,
+    "timestampEpochMs" : 1798589408920,
     "severity" : "LOW",
-    "reasons" : [ "Within 161.9 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "12 km WNW of Ocotillo, CA",
-    "magnitude" : 1.49,
-    "latitude" : 32.79217,
-    "longitude" : -116.10717,
-    "depthKm" : 10.01,
-    "timestampEpochMs" : 1798495414200,
-    "severity" : "LOW",
-    "reasons" : [ "Within 98.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 180.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "2 km SW of MacArthur Park, CA",
     "magnitude" : 1.48,
@@ -154,15 +154,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 104.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "2 km NW of Pomona, CA",
-    "magnitude" : 1.37,
-    "latitude" : 34.07717,
-    "longitude" : -117.77033,
-    "depthKm" : 13.0,
-    "timestampEpochMs" : 1798493863310,
-    "severity" : "LOW",
-    "reasons" : [ "Within 161.6 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "15 km NE of Thermal, CA",
     "magnitude" : 1.27,
     "latitude" : 33.73517,
@@ -181,14 +172,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 10.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "7 km SW of Pinon Hills, CA",
-    "magnitude" : 1.04,
-    "latitude" : 34.38917,
-    "longitude" : -117.7085,
-    "depthKm" : 4.91,
-    "timestampEpochMs" : 1798502721790,
+    "place" : "19 km SW of Ocotillo Wells, CA",
+    "magnitude" : 1.12,
+    "latitude" : 33.033,
+    "longitude" : -116.29,
+    "depthKm" : 7.66,
+    "timestampEpochMs" : 1798590040960,
     "severity" : "LOW",
-    "reasons" : [ "Within 192.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 88.7 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "2 km W of Sherman Oaks, CA",
     "magnitude" : 1.03,
@@ -198,6 +189,15 @@
     "timestampEpochMs" : 1798536864490,
     "severity" : "LOW",
     "reasons" : [ "Within 200.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "11 km NE of Julian, CA",
+    "magnitude" : 1.02,
+    "latitude" : 33.15033,
+    "longitude" : -116.51617,
+    "depthKm" : 9.91,
+    "timestampEpochMs" : 1798582581400,
+    "severity" : "LOW",
+    "reasons" : [ "Within 77.2 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "2 km NNE of Loma Linda, CA",
     "magnitude" : 1.0,
@@ -217,14 +217,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 94.3 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "9 km SE of Valle Vista, CA",
-    "magnitude" : 0.99,
-    "latitude" : 33.70167,
-    "longitude" : -116.8125,
-    "depthKm" : 14.56,
-    "timestampEpochMs" : 1798490739870,
+    "place" : "27 km ENE of Pine Valley, CA",
+    "magnitude" : 0.97,
+    "latitude" : 32.88867,
+    "longitude" : -116.25183,
+    "depthKm" : 10.86,
+    "timestampEpochMs" : 1798589159080,
     "severity" : "LOW",
-    "reasons" : [ "Within 114.3 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 87.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "1 km NNW of Murrieta, CA",
     "magnitude" : 0.94,
@@ -253,14 +253,23 @@
     "severity" : "LOW",
     "reasons" : [ "Within 102.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "9 km ESE of Anza, CA",
-    "magnitude" : 0.88,
-    "latitude" : 33.51933,
-    "longitude" : -116.5885,
-    "depthKm" : 8.38,
-    "timestampEpochMs" : 1798501410880,
+    "place" : "8 km NNE of Banning, CA",
+    "magnitude" : 0.9,
+    "latitude" : 33.999,
+    "longitude" : -116.856,
+    "depthKm" : 17.25,
+    "timestampEpochMs" : 1798590707500,
     "severity" : "LOW",
-    "reasons" : [ "Within 104.1 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 145.5 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "23 km N of Borrego Springs, CA",
+    "magnitude" : 0.85,
+    "latitude" : 33.46533,
+    "longitude" : -116.39717,
+    "depthKm" : 12.95,
+    "timestampEpochMs" : 1798577516400,
+    "severity" : "LOW",
+    "reasons" : [ "Within 109.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "15 km N of Yucca Valley, CA",
     "magnitude" : 0.82,
@@ -280,14 +289,23 @@
     "severity" : "LOW",
     "reasons" : [ "Within 123.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "17 km ESE of Julian, CA",
-    "magnitude" : 0.62,
-    "latitude" : 33.04567,
-    "longitude" : -116.425,
-    "depthKm" : 9.99,
-    "timestampEpochMs" : 1798501111930,
+    "place" : "14 km SE of Anza, CA",
+    "magnitude" : 0.67,
+    "latitude" : 33.4545,
+    "longitude" : -116.581,
+    "depthKm" : 6.34,
+    "timestampEpochMs" : 1798588623870,
     "severity" : "LOW",
-    "reasons" : [ "Within 77.9 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 98.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "4 km SW of Anza, CA",
+    "magnitude" : 0.59,
+    "latitude" : 33.53617,
+    "longitude" : -116.70567,
+    "depthKm" : 6.7,
+    "timestampEpochMs" : 1798582834460,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.6 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "4 km SW of Anza, CA",
     "magnitude" : 0.52,
@@ -297,15 +315,6 @@
     "timestampEpochMs" : 1798539351110,
     "severity" : "LOW",
     "reasons" : [ "Within 100.4 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "19 km SW of Ocotillo Wells, CA",
-    "magnitude" : 0.46,
-    "latitude" : 33.03667,
-    "longitude" : -116.287,
-    "depthKm" : 7.08,
-    "timestampEpochMs" : 1798507678550,
-    "severity" : "LOW",
-    "reasons" : [ "Within 89.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "14 km SE of Anza, CA",
     "magnitude" : 0.44,
