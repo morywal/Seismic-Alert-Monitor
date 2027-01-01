@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc" : "2026-12-31T20:06:33Z",
+  "generatedAtUtc" : "2027-01-01T01:33:24Z",
   "alerts" : [ {
     "place" : "144 km S of Boyolangu, Indonesia",
     "magnitude" : 6.0,
@@ -10,15 +10,6 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M6.0 >= M4.5" ]
   }, {
-    "place" : "62 km NNE of Hihifo, Tonga",
-    "magnitude" : 5.4,
-    "latitude" : -15.3972,
-    "longitude" : -173.6792,
-    "depthKm" : 105.919,
-    "timestampEpochMs" : 1798662318091,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M5.4 >= M4.5" ]
-  }, {
     "place" : "248 km ESE of Biak, Indonesia",
     "magnitude" : 5.1,
     "latitude" : -2.1748,
@@ -27,6 +18,15 @@
     "timestampEpochMs" : 1798717024620,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M5.1 >= M4.5" ]
+  }, {
+    "place" : "92 km SSE of Lakatoro, Vanuatu",
+    "magnitude" : 4.8,
+    "latitude" : -16.8127,
+    "longitude" : 167.8677,
+    "depthKm" : 72.812,
+    "timestampEpochMs" : 1798757262370,
+    "severity" : "MEDIUM",
+    "reasons" : [ "Magnitude M4.8 >= M4.5" ]
   }, {
     "place" : "73 km SW of Lixoúri, Greece",
     "magnitude" : 4.7,
@@ -55,39 +55,12 @@
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.6 >= M4.5" ]
   }, {
-    "place" : "273 km E of Levuka, Fiji",
-    "magnitude" : 4.6,
-    "latitude" : -17.9585,
-    "longitude" : -178.1052,
-    "depthKm" : 626.047,
-    "timestampEpochMs" : 1798677372002,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.6 >= M4.5" ]
-  }, {
-    "place" : "central Mid-Atlantic Ridge",
-    "magnitude" : 4.6,
-    "latitude" : -0.1716,
-    "longitude" : -18.1903,
-    "depthKm" : 10.0,
-    "timestampEpochMs" : 1798665899949,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.6 >= M4.5" ]
-  }, {
     "place" : "Southwest Indian Ridge",
     "magnitude" : 4.5,
     "latitude" : -31.2906,
     "longitude" : 58.3831,
     "depthKm" : 10.0,
     "timestampEpochMs" : 1798682764773,
-    "severity" : "MEDIUM",
-    "reasons" : [ "Magnitude M4.5 >= M4.5" ]
-  }, {
-    "place" : "5 km N of Ahuehuepan, Mexico",
-    "magnitude" : 4.5,
-    "latitude" : 18.0594,
-    "longitude" : -99.496,
-    "depthKm" : 72.831,
-    "timestampEpochMs" : 1798663306170,
     "severity" : "MEDIUM",
     "reasons" : [ "Magnitude M4.5 >= M4.5" ]
   }, {
@@ -109,6 +82,33 @@
     "severity" : "LOW",
     "reasons" : [ "Within 177.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "23 km ESE of Anza, CA",
+    "magnitude" : 2.28,
+    "latitude" : 33.472,
+    "longitude" : -116.44567,
+    "depthKm" : 9.28,
+    "timestampEpochMs" : 1798757853680,
+    "severity" : "LOW",
+    "reasons" : [ "Within 107.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "23 km ESE of Anza, CA",
+    "magnitude" : 2.24,
+    "latitude" : 33.4735,
+    "longitude" : -116.45133,
+    "depthKm" : 9.55,
+    "timestampEpochMs" : 1798758021350,
+    "severity" : "LOW",
+    "reasons" : [ "Within 107.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "23 km ESE of Anza, CA",
+    "magnitude" : 1.96,
+    "latitude" : 33.47,
+    "longitude" : -116.44267,
+    "depthKm" : 10.41,
+    "timestampEpochMs" : 1798757905330,
+    "severity" : "LOW",
+    "reasons" : [ "Within 107.3 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "7 km WSW of Hermosa Beach, CA",
     "magnitude" : 1.92,
     "latitude" : 33.84217,
@@ -117,6 +117,15 @@
     "timestampEpochMs" : 1798713509010,
     "severity" : "LOW",
     "reasons" : [ "Within 174.4 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "11 km WSW of Hermosa Beach, CA",
+    "magnitude" : 1.8,
+    "latitude" : 33.83167,
+    "longitude" : -118.5095,
+    "depthKm" : 4.19,
+    "timestampEpochMs" : 1798758227890,
+    "severity" : "LOW",
+    "reasons" : [ "Within 176.4 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "3 km S of Beaumont, CA",
     "magnitude" : 1.78,
@@ -127,14 +136,14 @@
     "severity" : "LOW",
     "reasons" : [ "Within 132.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "23 km SSE of Twentynine Palms, CA",
-    "magnitude" : 1.76,
-    "latitude" : 33.9415,
-    "longitude" : -116.00467,
-    "depthKm" : 1.77,
-    "timestampEpochMs" : 1798666696150,
+    "place" : "10 km N of Julian, CA",
+    "magnitude" : 1.71,
+    "latitude" : 33.1655,
+    "longitude" : -116.584,
+    "depthKm" : 1.14,
+    "timestampEpochMs" : 1798757869640,
     "severity" : "LOW",
-    "reasons" : [ "Within 173.6 km of target (32.7157, -117.1611) <= 250 km" ]
+    "reasons" : [ "Within 73.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "11 km WSW of Hermosa Beach, CA",
     "magnitude" : 1.69,
@@ -153,6 +162,15 @@
     "timestampEpochMs" : 1798735256640,
     "severity" : "LOW",
     "reasons" : [ "Within 176.8 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "23 km SSW of La Quinta, CA",
+    "magnitude" : 1.55,
+    "latitude" : 33.4825,
+    "longitude" : -116.43,
+    "depthKm" : 11.55,
+    "timestampEpochMs" : 1798758016130,
+    "severity" : "LOW",
+    "reasons" : [ "Within 109.1 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "8 km SSE of Redlands, CA",
     "magnitude" : 1.53,
@@ -190,24 +208,6 @@
     "severity" : "LOW",
     "reasons" : [ "Within 83.8 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
-    "place" : "7 km S of Idyllwild, CA",
-    "magnitude" : 1.38,
-    "latitude" : 33.68033,
-    "longitude" : -116.70783,
-    "depthKm" : 15.79,
-    "timestampEpochMs" : 1798669315340,
-    "severity" : "LOW",
-    "reasons" : [ "Within 115.3 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
-    "place" : "11 km SE of Salton City, CA",
-    "magnitude" : 1.28,
-    "latitude" : 33.222,
-    "longitude" : -115.88667,
-    "depthKm" : 6.2,
-    "timestampEpochMs" : 1798670901510,
-    "severity" : "LOW",
-    "reasons" : [ "Within 131.5 km of target (32.7157, -117.1611) <= 250 km" ]
-  }, {
     "place" : "8 km WNW of San Jacinto, CA",
     "magnitude" : 1.23,
     "latitude" : 33.82,
@@ -226,6 +226,24 @@
     "severity" : "LOW",
     "reasons" : [ "Within 123.5 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "24 km ESE of Anza, CA",
+    "magnitude" : 1.15,
+    "latitude" : 33.47133,
+    "longitude" : -116.43833,
+    "depthKm" : 10.43,
+    "timestampEpochMs" : 1798760842840,
+    "severity" : "LOW",
+    "reasons" : [ "Within 107.7 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "23 km SSW of La Quinta, CA",
+    "magnitude" : 0.84,
+    "latitude" : 33.4795,
+    "longitude" : -116.4295,
+    "depthKm" : 6.0,
+    "timestampEpochMs" : 1798757759510,
+    "severity" : "LOW",
+    "reasons" : [ "Within 108.9 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "7 km N of Lake Henshaw, CA",
     "magnitude" : 0.8,
     "latitude" : 33.30017,
@@ -235,6 +253,15 @@
     "severity" : "LOW",
     "reasons" : [ "Within 74.9 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
+    "place" : "4 km SW of Anza, CA",
+    "magnitude" : 0.79,
+    "latitude" : 33.535,
+    "longitude" : -116.70917,
+    "depthKm" : 6.16,
+    "timestampEpochMs" : 1798749683770,
+    "severity" : "LOW",
+    "reasons" : [ "Within 100.4 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
     "place" : "7 km SSE of Redlands, CA",
     "magnitude" : 0.79,
     "latitude" : 33.99333,
@@ -243,6 +270,15 @@
     "timestampEpochMs" : 1798707677740,
     "severity" : "LOW",
     "reasons" : [ "Within 142.1 km of target (32.7157, -117.1611) <= 250 km" ]
+  }, {
+    "place" : "3 km SW of Anza, CA",
+    "magnitude" : 0.71,
+    "latitude" : 33.53867,
+    "longitude" : -116.702,
+    "depthKm" : 5.64,
+    "timestampEpochMs" : 1798766296220,
+    "severity" : "LOW",
+    "reasons" : [ "Within 101.0 km of target (32.7157, -117.1611) <= 250 km" ]
   }, {
     "place" : "4 km WSW of Anza, CA",
     "magnitude" : 0.7,
